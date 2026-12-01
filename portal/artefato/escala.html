@@ -1,0 +1,689 @@
+<title>Portal da Escala 5x2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: barra fixa com abas; cada aba é uma coluna de cartões. A grade da escala é o centro do portal. */
+:root{
+  --bg:#f2f5f7; --card:#ffffff; --ink:#14202a; --mut:#5c6b78; --line:#d9e1e7; --soft:#e5edf3; --field:#ffffff;
+  --brand:#1f5f8b; --brand2:#2a78ad; --on-brand:#ffffff;
+  --work:#1f5f8b; --off:#e4e9ee; --sat:#b8650f;
+  --ok:#1f7a4d; --okbg:#e3f2ea; --warn:#9a5a0e; --warnbg:#fbf0e0; --err:#b3261e; --errbg:#fbe8e6;
+  --shadow:0 1px 2px rgba(20,32,42,.06),0 6px 20px rgba(20,32,42,.06); --radius:12px;
+  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1419; --card:#161e25; --ink:#e4eaef; --mut:#93a2ae; --line:#28343e; --soft:#1c2933; --field:#10171d;
+  --brand:#4f97c9; --brand2:#72b2de; --on-brand:#0b1218;
+  --work:#4f97c9; --off:#26323c; --sat:#e39b4f;
+  --ok:#62c393; --okbg:#16301f; --warn:#e3a55e; --warnbg:#382817; --err:#f08a80; --errbg:#3b1c19;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 6px 20px rgba(0,0,0,.25); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0e1419; --card:#161e25; --ink:#e4eaef; --mut:#93a2ae; --line:#28343e; --soft:#1c2933; --field:#10171d;
+  --brand:#4f97c9; --brand2:#72b2de; --on-brand:#0b1218;
+  --work:#4f97c9; --off:#26323c; --sat:#e39b4f;
+  --ok:#62c393; --okbg:#16301f; --warn:#e3a55e; --warnbg:#382817; --err:#f08a80; --errbg:#3b1c19;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 6px 20px rgba(0,0,0,.25); color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:14.5px; line-height:1.45}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--card)}
+h1,h2,h3,p,ul{margin:0}
+h1,h2{text-wrap:balance}
+button,input,select,textarea{font:inherit; color:inherit}
+:focus-visible{outline:2px solid var(--brand2); outline-offset:2px}
+.gut{max-width:1280px; margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky; top:env(safe-area-inset-top,0px); z-index:6; background:var(--card); border-bottom:1px solid var(--line)}
+.top{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; padding-block:10px 0}
+.brand{display:flex; align-items:center; gap:10px}
+.brand .mk{width:30px; height:30px; border-radius:8px; background:var(--brand); color:var(--on-brand); display:grid; place-items:center; font:600 12px/1 var(--mono); letter-spacing:-.02em}
+.brand b{display:block; font-size:15.5px} .brand small{color:var(--mut); font-size:12px}
+.status{font-size:12px; color:var(--mut); display:flex; align-items:center; gap:6px}
+.status i{width:8px; height:8px; border-radius:50%; background:var(--mut)}
+.status.on i{background:var(--ok)} .status.err i{background:var(--err)}
+nav.tabs{display:flex; gap:2px; overflow-x:auto; padding-block:6px 0; scrollbar-width:none}
+nav.tabs button{all:unset; cursor:pointer; padding:8px 12px 9px; font-weight:600; font-size:13.5px; color:var(--mut); border-bottom:2px solid transparent; white-space:nowrap}
+nav.tabs button[aria-selected="true"]{color:var(--ink); border-color:var(--brand)}
+nav.tabs button:focus-visible{outline-offset:-2px}
+main{display:flex; flex-direction:column; gap:12px; padding-block:14px 40px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:14px; display:flex; flex-direction:column; gap:10px; min-width:0}
+.card h2{font-size:16.5px} .card h3{font-size:13.5px}
+.row{display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between}
+.grp{display:flex; flex-wrap:wrap; gap:6px; align-items:center}
+.mut{color:var(--mut)} .small{font-size:12.5px}
+.aviso{background:var(--warnbg); border-radius:10px; padding:8px 12px; font-size:13px}
+.aviso b{color:var(--warn)}
+.chip{display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--soft); white-space:nowrap}
+.chip.ok{background:var(--okbg); color:var(--ok)} .chip.warn{background:var(--warnbg); color:var(--warn)} .chip.err{background:var(--errbg); color:var(--err)}
+.btn{cursor:pointer; border:1px solid var(--line); background:var(--card); border-radius:8px; padding:6px 12px; font-size:13px; font-weight:600}
+.btn:hover{border-color:var(--brand2)}
+.btn.pri{background:var(--brand); border-color:var(--brand); color:var(--on-brand)}
+.btn.dang{color:var(--err)}
+.btn:disabled{opacity:.5; cursor:default}
+.seg{display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden}
+.seg button{all:unset; cursor:pointer; padding:5px 11px; font-size:12.5px; font-weight:600; color:var(--mut); border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--brand); color:var(--on-brand)}
+.chips{display:flex; flex-wrap:wrap; gap:6px}
+.chips button{cursor:pointer; border:1px solid var(--line); background:var(--card); border-radius:999px; padding:3px 10px; font-size:12px; font-weight:600}
+.chips button[aria-pressed="true"]{background:var(--brand); border-color:var(--brand); color:var(--on-brand)}
+.chips button b{font-family:var(--mono); font-weight:600; margin-left:4px; opacity:.8}
+input[type=text],input[type=search],input[type=time],input[type=number],select,textarea{background:var(--field); border:1px solid var(--line); border-radius:8px; padding:6px 9px; font-size:13px; min-width:0}
+textarea{width:100%; resize:vertical}
+label.f{display:flex; flex-direction:column; gap:3px; font-size:11.5px; font-weight:700; color:var(--mut); letter-spacing:.02em; min-width:0}
+label.f > *{font-weight:400; color:var(--ink); letter-spacing:0}
+.tw{overflow-x:auto; border:1px solid var(--line); border-radius:10px}
+table{border-collapse:separate; border-spacing:0; width:100%; font-size:13px}
+th{background:var(--soft); color:var(--mut); font-size:11px; font-weight:700; letter-spacing:.03em; text-transform:uppercase; text-align:left; padding:6px 8px; white-space:nowrap; border-bottom:1px solid var(--line)}
+td{padding:5px 8px; border-bottom:1px solid var(--line); white-space:nowrap; vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+.c{text-align:center} .num{font-family:var(--mono); font-variant-numeric:tabular-nums}
+tfoot td{background:var(--soft); font-weight:700; border-top:1px solid var(--line); border-bottom:0}
+/* Visão geral */
+.kpis{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px}
+.kpi{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:10px 12px; display:flex; flex-direction:column; gap:2px}
+.kpi small{font-size:11px; font-weight:700; color:var(--mut); letter-spacing:.04em; text-transform:uppercase}
+.kpi b{font:600 22px/1.15 var(--mono)}
+.kpi span{font-size:12px; color:var(--mut)}
+.setores{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px}
+.st{all:unset; box-sizing:border-box; cursor:pointer; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:12px; display:flex; flex-direction:column; gap:8px}
+.st:hover{border-color:var(--brand2)}
+.st h3{font-size:15px} .st .n{font:600 24px/1.1 var(--mono)} .st .n small{font:600 12px var(--sans); color:var(--mut)}
+.wk{display:flex; gap:3px}
+.wk i{font-style:normal; font:600 10px/1 var(--mono); width:24px; text-align:center; padding:4px 0; border-radius:4px; background:var(--off); color:var(--mut)}
+.wk i.on{background:var(--work); color:var(--on-brand)} .wk i.q{background:var(--warnbg); color:var(--warn)}
+/* Grade da escala */
+.grade td.nm{position:sticky; left:0; background:var(--card); z-index:1; max-width:260px; overflow:hidden; text-overflow:ellipsis}
+.grade th.nm{position:sticky; left:0; z-index:2}
+.grade tfoot td.nm{background:var(--soft)}
+.dia{all:unset; box-sizing:border-box; cursor:pointer; width:44px; height:28px; border-radius:6px; display:grid; place-items:center; font:600 11px/1 var(--mono); background:var(--off); color:var(--mut)}
+.dia.on{background:var(--work); color:var(--on-brand)}
+.dia.on.sab{background:var(--sat)}
+.dia.fech{outline:2px dashed var(--err); outline-offset:-2px}
+.dia:disabled{cursor:default}
+.dia:not(:disabled):hover{filter:brightness(1.08)}
+.mini{display:inline-flex; gap:2px; vertical-align:middle}
+.mini i{width:8px; height:14px; border-radius:2px; background:var(--off)} .mini i.on{background:var(--work)} .mini i.on.sab{background:var(--sat)}
+.leg{display:flex; flex-wrap:wrap; gap:12px; font-size:12px; color:var(--mut); align-items:center}
+.leg .dia{width:30px; height:18px; cursor:default}
+.cob-bad{color:var(--err)} .cob-ok{color:var(--ok)}
+.linkbtn{all:unset; cursor:pointer; color:var(--brand2); font-size:12px; font-weight:600}
+.linkbtn:hover{text-decoration:underline}
+/* Setores: funcionamento */
+.grid2{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.func td input[type=time]{width:96px}
+.func select{font-size:12px; padding:4px 6px}
+.pend{padding-left:18px; display:flex; flex-direction:column; gap:4px; font-size:13px}
+.form{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px}
+.toast{position:fixed; left:50%; bottom:calc(16px + env(safe-area-inset-bottom,0px)); transform:translateX(-50%); background:var(--ink); color:var(--bg); padding:8px 14px; border-radius:8px; font-size:13px; z-index:20; box-shadow:var(--shadow)}
+.vazio{padding:36px 16px; text-align:center; color:var(--mut)}
+dialog{border:1px solid var(--line); border-radius:var(--radius); background:var(--card); color:var(--ink); padding:16px; width:min(560px,calc(100vw - 32px)); box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(10,16,22,.45)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important; animation:none!important}}
+</style>
+
+<header><div class="gut">
+  <div class="top">
+    <div class="brand"><span class="mk">5x2</span><div><b>Portal da Escala 5x2</b><small>Setores, horários e escala de 4 semanas</small></div></div>
+    <span class="status" id="status"><i></i><span>Conectando…</span></span>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Seções">
+    <button role="tab" data-tab="geral" aria-selected="true">Visão geral</button>
+    <button role="tab" data-tab="escala" aria-selected="false">Escala</button>
+    <button role="tab" data-tab="setores" aria-selected="false">Setores e horários</button>
+    <button role="tab" data-tab="pessoas" aria-selected="false">Colaboradores</button>
+    <button role="tab" data-tab="regras" aria-selected="false">Parâmetros</button>
+  </nav>
+</div></header>
+
+<main class="gut" id="main">
+  <div class="vazio" id="carga">Carregando os dados da escala…</div>
+
+  <!-- VISÃO GERAL -->
+  <section data-pane="geral" hidden>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <p class="aviso" id="avisoValid"></p>
+      <div class="kpis" id="kpis"></div>
+      <div class="setores" id="cards"></div>
+      <div class="card">
+        <div class="row"><h2>O que precisa de atenção</h2><span class="mut small">Conferência do modelo de 4 semanas</span></div>
+        <div class="tw"><table><thead><tr><th>Setor</th><th>Problema</th><th>Onde</th></tr></thead><tbody id="alertas"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESCALA -->
+  <section data-pane="escala" hidden>
+    <div class="card">
+      <div class="row">
+        <div class="grp"><select id="eSetor" aria-label="Setor"></select><span class="seg" id="eSem" role="group" aria-label="Semana"></span></div>
+        <div class="grp"><input type="search" id="eBusca" placeholder="Buscar nome ou função" aria-label="Buscar colaborador"></div>
+      </div>
+      <div class="chips" id="eSubs"></div>
+      <div class="leg">
+        <span><span class="dia on">8:24</span> trabalha</span><span><span class="dia">folga</span> folga</span><span><span class="dia on sab">8:24</span> sábado</span>
+        <span><span class="dia fech">—</span> setor fechado neste dia</span>
+        <span id="eDica"></span>
+      </div>
+      <div class="tw"><table class="grade">
+        <thead><tr><th class="nm">Colaborador</th><th>Função</th><th class="c">Seg</th><th class="c">Ter</th><th class="c">Qua</th><th class="c">Qui</th><th class="c">Sex</th><th class="c">Sáb</th><th class="c">Dom</th><th class="c">Horas</th><th class="c">Folgas</th><th>Conferência</th><th></th></tr></thead>
+        <tbody id="eRows"></tbody>
+        <tfoot id="eFoot"></tfoot>
+      </table></div>
+      <p class="mut small" id="eResumo"></p>
+    </div>
+    <div class="card">
+      <h2>Quatro semanas do setor</h2>
+      <p class="mut small">Presentes por dia em cada semana do modelo. Em vermelho, os dias abaixo da cobertura mínima.</p>
+      <div class="tw"><table><thead><tr><th>Semana</th><th class="c">Seg</th><th class="c">Ter</th><th class="c">Qua</th><th class="c">Qui</th><th class="c">Sex</th><th class="c">Sáb</th><th class="c">Dom</th><th class="c">Fora da meta</th></tr></thead><tbody id="eQuatro"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- SETORES -->
+  <section data-pane="setores" hidden>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <div class="row"><select id="sSetor" aria-label="Setor"></select><span class="mut small" id="sAlt"></span></div>
+      <div class="card">
+        <div class="row"><h2>Funcionamento</h2><span class="seg" id="sVig" role="group" aria-label="Vigência"></span></div>
+        <p class="mut small" id="sVigTxt"></p>
+        <div class="tw"><table class="func"><thead><tr><th>Dia</th><th>Situação do dia</th><th>Abre</th><th>Fecha</th><th>Intervalo</th><th>Status</th><th>Observação</th></tr></thead><tbody id="sFunc"></tbody></table></div>
+        <div class="row"><span class="mut small" id="sComp"></span><button class="btn pri" id="sSalvarF" disabled>Salvar horários</button></div>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <div class="row"><h2>Cobertura mínima</h2><button class="btn" id="sNovaCob">Nova regra</button></div>
+          <p class="mut small">Quantas pessoas precisam estar presentes. A regra pode valer para o setor inteiro, um subsetor ou uma função.</p>
+          <div class="tw"><table><thead><tr><th>Dia</th><th>Quem</th><th class="c">Mín.</th><th class="c">Máx.</th><th>Status</th><th></th></tr></thead><tbody id="sCob"></tbody></table></div>
+        </div>
+        <div class="card">
+          <div class="row"><h2>Pendências do setor</h2></div>
+          <ul class="pend" id="sPend"></ul>
+          <div class="grp"><input type="text" id="sPendNova" placeholder="Nova pendência" aria-label="Nova pendência" style="flex:1"><button class="btn" id="sPendAdd">Adicionar</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLABORADORES -->
+  <section data-pane="pessoas" hidden>
+    <div class="card">
+      <div class="row">
+        <div class="grp"><select id="pSetor" aria-label="Setor"></select><input type="search" id="pBusca" placeholder="Buscar nome ou função" aria-label="Buscar colaborador"><label class="grp small"><input type="checkbox" id="pInat"> mostrar inativos</label></div>
+        <button class="btn pri" id="pNovo">Novo colaborador</button>
+      </div>
+      <div class="tw"><table><thead><tr><th>Nome</th><th>Função</th><th>Subsetor</th><th>Sem 1</th><th>Sem 2</th><th>Sem 3</th><th>Sem 4</th><th class="c">Sábados</th><th></th></tr></thead><tbody id="pRows"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- PARÂMETROS -->
+  <section data-pane="regras" hidden>
+    <div class="grid2">
+      <div class="card">
+        <h2>Parâmetros da escala</h2>
+        <div class="form">
+          <label class="f">Meta semanal (horas)<input type="text" id="gMeta" inputmode="decimal"></label>
+          <label class="f">Jornada por dia trabalhado<input type="time" id="gJorn"></label>
+          <label class="f">Intervalo (minutos)<input type="number" id="gInt" min="0" step="5"></label>
+          <label class="f">Teto por dia<input type="time" id="gTeto"></label>
+          <label class="f">Entrada padrão<input type="time" id="gEnt"></label>
+        </div>
+        <label class="f">Validação<textarea id="gVal" rows="2"></textarea></label>
+        <div class="row"><span class="mut small">Mudar a jornada não altera os dias já marcados; vale para os próximos cliques na escala.</span><button class="btn pri" id="gSalvar">Salvar parâmetros</button></div>
+      </div>
+      <div class="card">
+        <h2>Pendências gerais</h2>
+        <ul class="pend" id="gPend"></ul>
+        <div class="grp"><input type="text" id="gPendNova" placeholder="Nova pendência" aria-label="Nova pendência geral" style="flex:1"><button class="btn" id="gPendAdd">Adicionar</button></div>
+        <h3>Como a conferência funciona</h3>
+        <ul class="pend mut">
+          <li>Cada semana de cada pessoa deve somar a meta semanal (hoje 42h) com 2 folgas.</li>
+          <li>Nenhum dia pode passar do teto diário.</li>
+          <li>Ninguém deve trabalhar num dia em que o setor está fechado no horário novo.</li>
+          <li>Os presentes de cada dia são comparados com as regras de cobertura mínima do setor.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlgPessoa"><form method="dialog" id="fPessoa" style="display:flex; flex-direction:column; gap:12px">
+  <h2 id="dpTit">Colaborador</h2>
+  <div class="form">
+    <label class="f" style="grid-column:1/-1">Nome<input type="text" id="dpNome" required></label>
+    <label class="f">Função<input type="text" id="dpFunc" list="dlFuncs"></label>
+    <label class="f">Setor<select id="dpSetor"></select></label>
+    <label class="f">Subsetor<input type="text" id="dpSub" list="dlSubs"></label>
+    <label class="f">Marcação (data)<input type="text" id="dpMarc" placeholder="ex.: 17/11"></label>
+  </div>
+  <label class="f">Observação<textarea id="dpObs" rows="2"></textarea></label>
+  <label class="grp small"><input type="checkbox" id="dpAtivo"> ativo na escala</label>
+  <p class="mut small" id="dpInfo"></p>
+  <div class="row"><span></span><div class="grp"><button class="btn" value="cancel" formnovalidate>Cancelar</button><button class="btn pri" id="dpSalvar" value="ok">Salvar</button></div></div>
+</form></dialog>
+<datalist id="dlFuncs"></datalist><datalist id="dlSubs"></datalist>
+
+<dialog id="dlgCob"><form method="dialog" id="fCob" style="display:flex; flex-direction:column; gap:12px">
+  <h2>Regra de cobertura</h2>
+  <div class="form">
+    <label class="f">Dia<select id="dcDia"></select></label>
+    <label class="f">Vale para<select id="dcTipo"><option value="setor">setor inteiro</option><option value="subsetor">um subsetor</option><option value="funcao">uma função</option></select></label>
+    <label class="f" id="dcAlvoL">Qual<select id="dcAlvo"></select></label>
+    <label class="f">Mínimo<input type="number" id="dcMin" min="0" required></label>
+    <label class="f">Máximo (opcional)<input type="number" id="dcMax" min="0"></label>
+    <label class="f">Status<select id="dcSit"><option value="confirmado">confirmado</option><option value="provisorio">provisório</option><option value="a_confirmar">a confirmar</option></select></label>
+  </div>
+  <label class="f">Observação<input type="text" id="dcObs"></label>
+  <div class="row"><span></span><div class="grp"><button class="btn" value="cancel" formnovalidate>Cancelar</button><button class="btn pri" value="ok">Salvar</button></div></div>
+</form></dialog>
+
+<script>
+(function(){
+'use strict';
+const DIAS = ['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
+const DIAS_L = ['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'];
+const SIT = {confirmado:['ok','confirmado'], provisorio:['warn','provisório'], a_confirmar:['err','a confirmar']};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const titulo = s => String(s || '').toLowerCase().replace(/(^|[\s(\-\/])(\p{L})/gu, (m,a,b) => a + b.toUpperCase()).replace(/\b(De|Da|Do|Dos|Das|E)\b/g, m => m.toLowerCase());
+const hm = m => { m = Math.round(m || 0); return Math.floor(m/60) + ':' + String(m%60).padStart(2,'0'); };
+const hmToMin = s => { const m = /^(\d{1,2}):(\d{2})$/.exec(String(s||'').trim()); return m ? (+m[1])*60 + (+m[2]) : null; };
+const lerLS = (k, d) => { try{ const v = localStorage.getItem('escala5x2.' + k); return v == null ? d : v; }catch(e){ return d; } };
+const gravaLS = (k, v) => { try{ localStorage.setItem('escala5x2.' + k, v); }catch(e){} };
+
+let DB = null, USER = null, MEU_ID = null, PODE = true;
+let GERAL = null, SETORES = {}, PESSOAS = {};
+let carregou = {geral:false, setores:false, pessoas:false};
+let aba = lerLS('aba', 'geral');
+let eSetor = lerLS('setor', 'PRODUCAO'), eSem = +lerLS('semana', '1') || 1, eSub = null;
+let sVig = 'novo', sRasc = null;
+
+/* ---------------------------------------------------------- utilidades */
+function toast(t){
+  const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role','status'); d.textContent = t;
+  document.body.appendChild(d); setTimeout(() => d.remove(), 2600);
+}
+function status(cls, t){ const s = $('status'); s.className = 'status ' + cls; s.lastElementChild.textContent = t; }
+function falha(e){
+  const c = e && e.code;
+  if(c === 'invalid_argument'){ PODE = false; toast('Seu acesso é só de leitura. Peça acesso de colaborador a quem compartilhou o portal.'); renderTudo(); return; }
+  if(c === 'quota_exceeded'){ toast('O banco do portal está cheio. Remova colaboradores inativos antigos.'); return; }
+  toast('Não foi possível salvar agora. Tente de novo em instantes.');
+}
+function carimbo(){ return {alterado_por: MEU_ID || null, alterado_em: new Date().toISOString()}; }
+const listaSetores = () => Object.values(SETORES).sort((a,b) => (a.ordem||0) - (b.ordem||0));
+const nomeSetor = c => (SETORES[c] && SETORES[c].nome) || c;
+const ativos = cod => Object.values(PESSOAS).filter(p => p.setor === cod && p.ativo !== false);
+const jornada = () => (GERAL && +GERAL.jornada_dia_min) || 504;
+const meta = () => (GERAL && +GERAL.meta_semanal_min) || 2520;
+const teto = () => (GERAL && +GERAL.jornada_max_dia_min) || 600;
+const semana = (p, w) => (p.modelo && p.modelo['s' + w]) || [0,0,0,0,0,0,0];
+const fechado = (cod, d) => { const f = SETORES[cod] && SETORES[cod].funcionamento && SETORES[cod].funcionamento.novo; return !!(f && f[d] && f[d].aberto === false); };
+
+function confere(p, w){
+  const s = semana(p, w), tot = s.reduce((a,b) => a + (+b||0), 0), folgas = s.filter(v => !v).length, prob = [];
+  if(!tot) return {tot, folgas, prob:['sem escala nesta semana'], ok:false};
+  if(tot !== meta()) prob.push(hm(tot) + ' (meta ' + hm(meta()) + ')');
+  if(folgas !== 2) prob.push(folgas + ' folga' + (folgas === 1 ? '' : 's') + ' (esperado 2)');
+  if(s.some(v => v > teto())) prob.push('dia acima de ' + hm(teto()));
+  const f = s.map((v,d) => v && fechado(p.setor, d) ? DIAS[d] : null).filter(Boolean);
+  if(f.length) prob.push('trabalha com setor fechado: ' + f.join(', '));
+  return {tot, folgas, prob, ok:!prob.length};
+}
+function quemDaRegra(r){ return r.funcao ? 'Função ' + titulo(r.funcao) : r.subsetor ? 'Subsetor ' + titulo(r.subsetor) : 'Setor inteiro'; }
+function presentes(cod, w, d, r){
+  return ativos(cod).filter(p => (+semana(p, w)[d] || 0) > 0 && (!r || ((!r.funcao || p.funcao === r.funcao) && (!r.subsetor || p.subsetor === r.subsetor)))).length;
+}
+function cobFalhas(cod, w){
+  const out = [];
+  ((SETORES[cod] && SETORES[cod].cobertura) || []).forEach(r => {
+    const d = (+r.dia) - 1, n = presentes(cod, w, d, r);
+    if(n < (+r.minimo||0) || (r.maximo != null && r.maximo !== '' && n > +r.maximo)) out.push({r, d, n});
+  });
+  return out;
+}
+
+/* ---------------------------------------------------------- abas */
+function mostraAba(t){
+  aba = t; gravaLS('aba', t);
+  document.querySelectorAll('nav.tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
+  if(!pronto()) return;
+  document.querySelectorAll('[data-pane]').forEach(s => s.hidden = s.dataset.pane !== t);
+  renderAba();
+}
+document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => mostraAba(b.dataset.tab));
+const pronto = () => carregou.geral && carregou.setores && carregou.pessoas;
+
+function renderAba(){
+  if(!pronto()) return;
+  if(!Object.keys(SETORES).length){
+    $('carga').hidden = false;
+    $('carga').innerHTML = 'Ainda não há setores cadastrados neste portal. Os dados da planilha Escala_5x2.xlsx entram por uma carga inicial.';
+    document.querySelectorAll('[data-pane]').forEach(s => s.hidden = true);
+    return;
+  }
+  $('carga').hidden = true;
+  document.querySelectorAll('[data-pane]').forEach(s => s.hidden = s.dataset.pane !== aba);
+  ({geral:renderGeral, escala:renderEscala, setores:renderSetores, pessoas:renderPessoas, regras:renderRegras})[aba]();
+}
+function renderTudo(){ preencheSelects(); renderAba(); }
+
+function preencheSelects(){
+  const ss = listaSetores();
+  if(!SETORES[eSetor] && ss.length) eSetor = ss[0].codigo;
+  const opts = ss.map(s => `<option value="${esc(s.codigo)}">${esc(s.nome)}</option>`).join('');
+  ['eSetor','sSetor','pSetor','dpSetor'].forEach(id => { const el = $(id); const v = el.value; el.innerHTML = opts; el.value = SETORES[v] ? v : eSetor; });
+  $('eSetor').value = eSetor; $('sSetor').value = eSetor; $('pSetor').value = eSetor;
+}
+
+/* ---------------------------------------------------------- visão geral */
+function renderGeral(){
+  $('avisoValid').innerHTML = '<b>Validação pendente:</b> ' + esc((GERAL && GERAL.validacao) || 'confirmar legislação, convenção coletiva e horários antes de implantar.');
+  const todos = Object.values(PESSOAS).filter(p => p.ativo !== false);
+  let foraMeta = 0, cobBad = 0;
+  listaSetores().forEach(s => { [1,2,3,4].forEach(w => { cobBad += cobFalhas(s.codigo, w).length; }); });
+  todos.forEach(p => { [1,2,3,4].forEach(w => { if(!confere(p, w).ok) foraMeta++; }); });
+  const sabados = todos.filter(p => [1,2,3,4].some(w => +semana(p, w)[5] > 0)).length;
+  const pend = (GERAL && GERAL.pendencias || []).length + listaSetores().reduce((a,s) => a + (s.pendencias||[]).length, 0);
+  $('kpis').innerHTML = [
+    ['Colaboradores', todos.length, listaSetores().length + ' setores'],
+    ['Meta semanal', hm(meta()), hm(jornada()) + ' por dia, 2 folgas'],
+    ['Semanas fora da meta', foraMeta, 'de ' + todos.length * 4 + ' pessoa-semanas'],
+    ['Falhas de cobertura', cobBad, 'dias abaixo do mínimo'],
+    ['Trabalham sábado', sabados, 'em ao menos 1 semana'],
+    ['Pendências', pend, 'para fechar os setores'],
+  ].map(([k,v,s]) => `<div class="kpi"><small>${k}</small><b>${esc(v)}</b><span>${esc(s)}</span></div>`).join('');
+
+  $('cards').innerHTML = listaSetores().map(s => {
+    const ps = ativos(s.codigo), f = (s.funcionamento && s.funcionamento.novo) || [];
+    let bad = 0; ps.forEach(p => [1,2,3,4].forEach(w => { if(!confere(p,w).ok) bad++; }));
+    const cb = [1,2,3,4].reduce((a,w) => a + cobFalhas(s.codigo, w).length, 0);
+    const chip = bad || cb ? `<span class="chip err">${bad + cb} alerta${bad+cb>1?'s':''}</span>` : '<span class="chip ok">escala conferida</span>';
+    return `<button class="st" data-cod="${esc(s.codigo)}">
+      <div class="row"><h3>${esc(s.nome)}</h3>${chip}</div>
+      <div class="n">${ps.length} <small>colaboradores${(s.subsetores||[]).length>1 ? ' · ' + s.subsetores.length + ' subsetores' : ''}</small></div>
+      <div class="wk" aria-label="Dias de funcionamento no horário novo">${DIAS.map((d,i) => { const a = f[i] && f[i].aberto; return `<i class="${a===true?'on':a==null?'q':''}" title="${d}: ${a===true?'aberto':a==null?'a definir':'fechado'}">${d[0]}</i>`; }).join('')}</div>
+      <span class="mut small">${esc(s.observacao || '')}</span>
+    </button>`;
+  }).join('');
+  $('cards').querySelectorAll('.st').forEach(b => b.onclick = () => { eSetor = b.dataset.cod; gravaLS('setor', eSetor); eSub = null; preencheSelects(); mostraAba('escala'); });
+
+  const al = [];
+  listaSetores().forEach(s => {
+    const porProb = {};
+    ativos(s.codigo).forEach(p => [1,2,3,4].forEach(w => { const c = confere(p, w); c.prob.forEach(t => { const k = t.replace(/^\d+:\d+ \(meta.*\)$/, 'horas fora da meta'); (porProb[k] = porProb[k] || new Set()).add(titulo(p.nome).split(' ')[0] + ' (S' + w + ')'); }); }));
+    Object.entries(porProb).forEach(([k, v]) => al.push([s.nome, k, [...v].slice(0,6).join(', ') + (v.size > 6 ? ' e mais ' + (v.size-6) : '')]));
+    [1,2,3,4].forEach(w => cobFalhas(s.codigo, w).forEach(x => al.push([s.nome, quemDaRegra(x.r) + ': ' + x.n + ' presente' + (x.n===1?'':'s') + ' (mín. ' + x.r.minimo + (x.r.maximo!=null&&x.r.maximo!==''?', máx. ' + x.r.maximo:'') + ')', 'Semana ' + w + ', ' + DIAS_L[x.d]])));
+  });
+  $('alertas').innerHTML = al.length ? al.map(a => `<tr><td><b>${esc(a[0])}</b></td><td style="white-space:normal">${esc(a[1])}</td><td style="white-space:normal" class="mut">${esc(a[2])}</td></tr>`).join('')
+    : '<tr><td colspan="3" class="mut">Nenhum problema: todas as semanas batem a meta e a cobertura.</td></tr>';
+}
+
+/* ---------------------------------------------------------- escala */
+function renderEscala(){
+  $('eSetor').value = eSetor;
+  $('eSem').innerHTML = [1,2,3,4].map(w => `<button aria-pressed="${w===eSem}" data-w="${w}">Semana ${w}</button>`).join('');
+  $('eSem').querySelectorAll('button').forEach(b => b.onclick = () => { eSem = +b.dataset.w; gravaLS('semana', eSem); renderEscala(); });
+  const doSetor = ativos(eSetor), cont = {};
+  doSetor.forEach(p => cont[p.subsetor] = (cont[p.subsetor]||0) + 1);
+  const subs = Object.keys(cont).sort();
+  if(eSub && !cont[eSub]) eSub = null;
+  $('eSubs').innerHTML = subs.length > 1 ? `<button aria-pressed="${!eSub}" data-s="">Todos<b>${doSetor.length}</b></button>` + subs.map(s => `<button aria-pressed="${eSub===s}" data-s="${esc(s)}">${esc(titulo(s))}<b>${cont[s]}</b></button>`).join('') : '';
+  $('eSubs').querySelectorAll('button').forEach(b => b.onclick = () => { eSub = b.dataset.s || null; renderEscala(); });
+  $('eDica').textContent = PODE ? 'Clique num dia para alternar entre trabalho (' + hm(jornada()) + ') e folga.' : 'Acesso só de leitura.';
+
+  const q = $('eBusca').value.trim().toLowerCase();
+  const ps = doSetor.filter(p => (!eSub || p.subsetor === eSub) && (!q || (p.nome + ' ' + p.funcao).toLowerCase().includes(q)))
+                    .sort((a,b) => (a.subsetor||'').localeCompare(b.subsetor||'') || a.nome.localeCompare(b.nome));
+  let ok = 0;
+  $('eRows').innerHTML = ps.map(p => {
+    const s = semana(p, eSem), c = confere(p, eSem); if(c.ok) ok++;
+    return `<tr data-id="${esc(p.id)}">
+      <td class="nm"><b title="${esc(titulo(p.nome))}">${esc(titulo(p.nome))}</b>${p.marcacao ? ` <span class="chip warn" title="Data entre parênteses na planilha">${esc(p.marcacao)}</span>` : ''}</td>
+      <td class="mut small">${p.funcao && p.funcao !== 'Não informado' ? esc(titulo(p.funcao)) : '<span class="chip err">sem função</span>'}</td>
+      ${s.map((v,d) => `<td class="c"><button class="dia${v>0?' on':''}${d===5?' sab':''}${fechado(p.setor,d)?' fech':''}" data-d="${d}" ${PODE?'':'disabled'} aria-label="${esc(titulo(p.nome))}, ${DIAS_L[d]}: ${v>0?'trabalha '+hm(v):'folga'}">${v>0?hm(v):'folga'}</button></td>`).join('')}
+      <td class="c num">${hm(c.tot)}</td><td class="c num">${c.folgas}</td>
+      <td style="white-space:normal; min-width:150px">${c.ok ? '<span class="chip ok">ok</span>' : c.prob.map(t => `<span class="chip err">${esc(t)}</span>`).join(' ')}</td>
+      <td>${PODE ? `<button class="linkbtn" data-rep="1" title="Copiar a semana ${eSem} para as outras três">copiar p/ 4 semanas</button>` : ''}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="13" class="mut">Ninguém encontrado.</td></tr>';
+
+  const regras = (SETORES[eSetor] && SETORES[eSetor].cobertura) || [];
+  const presDia = DIAS.map((_,d) => ps.filter(p => +semana(p, eSem)[d] > 0).length);
+  const falhasDia = DIAS.map((_,d) => regras.filter(r => +r.dia - 1 === d).map(r => ({r, n: presentes(eSetor, eSem, d, r)})).filter(x => x.n < (+x.r.minimo||0) || (x.r.maximo!=null && x.r.maximo!=='' && x.n > +x.r.maximo)));
+  $('eFoot').innerHTML = `<tr><td class="nm">Presentes${eSub||q ? ' (filtro)' : ''}</td><td></td>${presDia.map((n,d) => `<td class="c num ${falhasDia[d].length?'cob-bad':''}" title="${esc(falhasDia[d].map(x => quemDaRegra(x.r) + ': ' + x.n + ' (mín. ' + x.r.minimo + ')').join('; '))}">${n}${falhasDia[d].length?' ⚠':''}</td>`).join('')}<td colspan="4"></td></tr>`;
+  $('eResumo').textContent = ps.length ? `${ok} de ${ps.length} conferem na semana ${eSem}.` + (regras.length ? ' Regras de cobertura: ' + regras.map(r => quemDaRegra(r) + ' no ' + DIAS_L[r.dia-1].toLowerCase() + ' (mín. ' + r.minimo + ')').join('; ') + '.' : ' Sem regra de cobertura neste setor.') : '';
+
+  $('eRows').querySelectorAll('button.dia').forEach(b => b.onclick = () => alterna(b.closest('tr').dataset.id, +b.dataset.d));
+  $('eRows').querySelectorAll('[data-rep]').forEach(b => b.onclick = () => replica(b.closest('tr').dataset.id));
+
+  $('eQuatro').innerHTML = [1,2,3,4].map(w => {
+    const fal = cobFalhas(eSetor, w), bad = ativos(eSetor).filter(p => !confere(p, w).ok).length;
+    return `<tr><td><button class="linkbtn" data-w="${w}">Semana ${w}</button></td>${DIAS.map((_,d) => { const n = presentes(eSetor, w, d), f = fal.some(x => x.d === d); return `<td class="c num ${f?'cob-bad':''}">${n || '<span class="mut">0</span>'}${f?' ⚠':''}</td>`; }).join('')}<td class="c">${bad ? `<span class="chip err">${bad}</span>` : '<span class="chip ok">0</span>'}</td></tr>`;
+  }).join('');
+  $('eQuatro').querySelectorAll('[data-w]').forEach(b => b.onclick = () => { eSem = +b.dataset.w; gravaLS('semana', eSem); renderEscala(); });
+}
+$('eSetor').onchange = e => { eSetor = e.target.value; eSub = null; gravaLS('setor', eSetor); renderEscala(); };
+$('eBusca').oninput = renderEscala;
+
+const filaPessoa = {};
+async function gravaPessoa(id, patch){
+  // uma escrita por vez por documento: encadeia na fila do colaborador
+  const p = filaPessoa[id] || Promise.resolve();
+  const n = p.then(() => DB.doc('colaboradores/' + id).update(Object.assign(patch, carimbo()))).catch(falha);
+  filaPessoa[id] = n; return n;
+}
+function alterna(id, d){
+  const p = PESSOAS[id]; if(!p || !PODE) return;
+  const s = semana(p, eSem).slice(); s[d] = s[d] > 0 ? 0 : jornada();
+  p.modelo = Object.assign({}, p.modelo, {['s' + eSem]: s});   // otimista; o snapshot confirma
+  renderEscala();
+  gravaPessoa(id, {modelo: {['s' + eSem]: s}});
+}
+function replica(id){
+  const p = PESSOAS[id]; if(!p) return;
+  const s = semana(p, eSem).slice(), m = {s1:s.slice(), s2:s.slice(), s3:s.slice(), s4:s.slice()};
+  p.modelo = m; renderEscala();
+  gravaPessoa(id, {modelo: m}).then(() => toast('Semana ' + eSem + ' copiada para as 4 semanas de ' + titulo(p.nome).split(' ')[0] + '.'));
+}
+
+/* ---------------------------------------------------------- setores */
+function renderSetores(){
+  const s = SETORES[eSetor]; if(!s) return;
+  $('sSetor').value = eSetor;
+  $('sVig').innerHTML = [['atual','Atual (antes da 5x2)'],['novo','Novo (5x2)']].map(([k,t]) => `<button aria-pressed="${k===sVig}" data-v="${k}">${t}</button>`).join('');
+  $('sVig').querySelectorAll('button').forEach(b => b.onclick = () => { sVig = b.dataset.v; sRasc = null; renderSetores(); });
+  $('sVigTxt').textContent = sVig === 'atual' ? 'Horário que o setor cumpre hoje. Serve para comparar com o novo.' : 'Horário proposto para a escala 5x2. Dias fechados aqui aparecem tracejados na escala.';
+  const base = (s.funcionamento && s.funcionamento[sVig]) || [];
+  if(!sRasc) sRasc = DIAS.map((_,d) => Object.assign({aberto:null, abre:null, fecha:null, ini:null, fim:null, sit:'a_confirmar', obs:null}, base[d] || {}));
+  const dis = PODE ? '' : 'disabled';
+  $('sFunc').innerHTML = sRasc.map((f,d) => {
+    const ab = f.aberto === true ? 'aberto' : f.aberto === false ? 'fechado' : 'indef';
+    const t = (k) => `<input type="time" data-k="${k}" value="${esc(f[k]||'')}" ${f.aberto===false||!PODE?'disabled':''} aria-label="${DIAS_L[d]}: ${k}">`;
+    return `<tr data-d="${d}"><td><b>${DIAS[d]}</b></td>
+      <td><select data-k="aberto" ${dis} aria-label="${DIAS_L[d]}: situação"><option value="aberto" ${ab==='aberto'?'selected':''}>aberto</option><option value="fechado" ${ab==='fechado'?'selected':''}>fechado</option><option value="indef" ${ab==='indef'?'selected':''}>a definir</option></select></td>
+      <td>${t('abre')}</td><td>${t('fecha')}</td><td>${t('ini')} – ${t('fim')}</td>
+      <td><select data-k="sit" ${dis} aria-label="${DIAS_L[d]}: status">${Object.entries(SIT).map(([k,[,n]]) => `<option value="${k}" ${f.sit===k?'selected':''}>${n}</option>`).join('')}</select></td>
+      <td><input type="text" data-k="obs" value="${esc(f.obs||'')}" ${dis} style="width:100%; min-width:180px" aria-label="${DIAS_L[d]}: observação"></td></tr>`;
+  }).join('');
+  $('sFunc').querySelectorAll('[data-k]').forEach(el => el.onchange = () => {
+    const d = +el.closest('tr').dataset.d, k = el.dataset.k, f = sRasc[d];
+    if(k === 'aberto'){ f.aberto = el.value === 'aberto' ? true : el.value === 'fechado' ? false : null; if(f.aberto === false){ f.abre = f.fecha = f.ini = f.fim = null; } }
+    else f[k] = el.value || null;
+    $('sSalvarF').disabled = !PODE; renderSetores(); $('sSalvarF').disabled = !PODE;
+  });
+  const lin = sRasc.map((f,d) => { if(f.aberto === true && f.abre && f.fecha){ const tot = hmToMin(f.fecha) - hmToMin(f.abre) - (f.ini && f.fim ? hmToMin(f.fim) - hmToMin(f.ini) : 0); return DIAS[d] + ' ' + hm(tot); } return null; }).filter(Boolean);
+  $('sComp').textContent = lin.length ? 'Horas efetivas por dia aberto: ' + lin.join(' · ') : 'Nenhum dia com horário completo.';
+  const alt = s.funcionamento_alterado_em ? 'Horários alterados em ' + new Date(s.funcionamento_alterado_em).toLocaleString('pt-BR', {day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit'}) : '';
+  $('sAlt').textContent = alt; nomeQuem(s.alterado_por).then(n => { if(n && alt) $('sAlt').textContent = alt + ' por ' + n; });
+
+  const cob = (s.cobertura || []).slice().sort((a,b) => a.dia - b.dia);
+  $('sCob').innerHTML = cob.map(r => `<tr><td>${DIAS_L[r.dia-1]}</td><td style="white-space:normal">${esc(quemDaRegra(r))}${r.obs?`<div class="mut small">${esc(r.obs)}</div>`:''}</td><td class="c num">${esc(r.minimo)}</td><td class="c num">${r.maximo!=null&&r.maximo!==''?esc(r.maximo):'—'}</td><td><span class="chip ${SIT[r.sit]?SIT[r.sit][0]:''}">${SIT[r.sit]?SIT[r.sit][1]:esc(r.sit)}</span></td>
+    <td>${PODE?`<button class="linkbtn" data-ed="${esc(r.id)}">editar</button> · <button class="linkbtn" data-rm="${esc(r.id)}" style="color:var(--err)">remover</button>`:''}</td></tr>`).join('')
+    || '<tr><td colspan="6" class="mut">Nenhuma regra ainda. Sem regra, a escala não confere quantas pessoas ficam por dia.</td></tr>';
+  $('sCob').querySelectorAll('[data-ed]').forEach(b => b.onclick = () => abreCob(cob.find(r => r.id === b.dataset.ed)));
+  $('sCob').querySelectorAll('[data-rm]').forEach(b => b.onclick = () => salvaCobs((s.cobertura||[]).filter(r => r.id !== b.dataset.rm), 'Regra removida.'));
+  $('sNovaCob').disabled = !PODE;
+
+  $('sPend').innerHTML = (s.pendencias || []).map((t,i) => `<li>${esc(t)} ${PODE?`<button class="linkbtn" data-ok="${i}">resolvida</button>`:''}</li>`).join('') || '<li class="mut">Nenhuma pendência.</li>';
+  $('sPend').querySelectorAll('[data-ok]').forEach(b => b.onclick = () => gravaSetor({pendencias: (s.pendencias||[]).filter((_,i) => i !== +b.dataset.ok)}, 'Pendência resolvida.'));
+  $('sPendAdd').disabled = $('sPendNova').disabled = !PODE;
+}
+$('sSetor').onchange = e => { eSetor = e.target.value; gravaLS('setor', eSetor); sRasc = null; renderSetores(); };
+$('sSalvarF').onclick = () => {
+  for(const [d,f] of sRasc.entries()){
+    if(f.aberto === true && f.abre && f.fecha && hmToMin(f.fecha) <= hmToMin(f.abre)){ toast(DIAS_L[d] + ': o fechamento precisa ser depois da abertura.'); return; }
+    if(!!f.ini !== !!f.fim){ toast(DIAS_L[d] + ': informe início e fim do intervalo, ou deixe os dois vazios.'); return; }
+  }
+  gravaSetor({funcionamento: {[sVig]: sRasc}, funcionamento_alterado_em: new Date().toISOString()}, 'Horários salvos.').then(() => { sRasc = null; $('sSalvarF').disabled = true; });
+};
+$('sPendAdd').onclick = () => { const t = $('sPendNova').value.trim(); if(!t) return; const s = SETORES[eSetor]; gravaSetor({pendencias: (s.pendencias||[]).concat(t)}, 'Pendência adicionada.').then(() => $('sPendNova').value = ''); };
+
+const filaSetor = {};
+function gravaSetor(patch, msg){
+  const cod = eSetor, p = filaSetor[cod] || Promise.resolve();
+  const n = p.then(() => DB.doc('setores/' + cod).update(Object.assign(patch, carimbo()))).then(() => { if(msg) toast(msg); }).catch(falha);
+  filaSetor[cod] = n; return n;
+}
+function salvaCobs(lista, msg){ return gravaSetor({cobertura: lista}, msg); }
+
+let cobEd = null;
+function abreCob(r){
+  cobEd = r || null; const s = SETORES[eSetor];
+  $('dcDia').innerHTML = DIAS_L.map((d,i) => `<option value="${i+1}">${d}</option>`).join('');
+  $('dcDia').value = r ? r.dia : 6;
+  $('dcTipo').value = r ? (r.funcao ? 'funcao' : r.subsetor ? 'subsetor' : 'setor') : 'setor';
+  $('dcMin').value = r ? r.minimo : 1; $('dcMax').value = r && r.maximo != null ? r.maximo : '';
+  $('dcSit').value = r ? r.sit : 'provisorio'; $('dcObs').value = r && r.obs || '';
+  const alvo = () => {
+    const t = $('dcTipo').value; $('dcAlvoL').hidden = t === 'setor';
+    const lista = t === 'subsetor' ? (s.subsetores || []) : [...new Set(ativos(eSetor).map(p => p.funcao))].sort();
+    $('dcAlvo').innerHTML = lista.map(x => `<option value="${esc(x)}">${esc(titulo(x))}</option>`).join('');
+    if(r) $('dcAlvo').value = t === 'subsetor' ? r.subsetor : r.funcao;
+  };
+  $('dcTipo').onchange = alvo; alvo();
+  $('dlgCob').showModal();
+}
+$('sNovaCob').onclick = () => abreCob(null);
+$('fCob').addEventListener('submit', e => {
+  if(e.submitter && e.submitter.value === 'cancel') return;
+  const t = $('dcTipo').value, s = SETORES[eSetor];
+  const r = {id: cobEd ? cobEd.id : 'r' + Date.now().toString(36), dia: +$('dcDia').value, minimo: +$('dcMin').value,
+             maximo: $('dcMax').value === '' ? null : +$('dcMax').value, subsetor: t === 'subsetor' ? $('dcAlvo').value : null,
+             funcao: t === 'funcao' ? $('dcAlvo').value : null, sit: $('dcSit').value, obs: $('dcObs').value.trim() || null};
+  if(r.maximo != null && r.maximo < r.minimo){ e.preventDefault(); toast('O máximo não pode ser menor que o mínimo.'); return; }
+  const lista = (s.cobertura || []).filter(x => x.id !== r.id).concat(r);
+  salvaCobs(lista, cobEd ? 'Regra atualizada.' : 'Regra criada.');
+});
+
+/* ---------------------------------------------------------- colaboradores */
+function renderPessoas(){
+  $('pSetor').value = eSetor; $('pNovo').disabled = !PODE;
+  const q = $('pBusca').value.trim().toLowerCase(), inat = $('pInat').checked;
+  const ps = Object.values(PESSOAS).filter(p => p.setor === eSetor && (inat || p.ativo !== false) && (!q || (p.nome + ' ' + p.funcao).toLowerCase().includes(q)))
+    .sort((a,b) => (a.subsetor||'').localeCompare(b.subsetor||'') || a.nome.localeCompare(b.nome));
+  $('pRows').innerHTML = ps.map(p => {
+    const sab = [1,2,3,4].filter(w => +semana(p,w)[5] > 0).length;
+    return `<tr data-id="${esc(p.id)}" ${p.ativo===false?'style="opacity:.55"':''}>
+      <td><b>${esc(titulo(p.nome))}</b>${p.marcacao?` <span class="chip warn">${esc(p.marcacao)}</span>`:''}${p.obs?` <span class="chip err" title="${esc(p.obs)}">obs.</span>`:''}${p.ativo===false?' <span class="chip">inativo</span>':''}</td>
+      <td>${p.funcao && p.funcao !== 'Não informado' ? esc(titulo(p.funcao)) : '<span class="chip err">não informada</span>'}</td>
+      <td>${esc(titulo(p.subsetor))}</td>
+      ${[1,2,3,4].map(w => `<td><span class="mini" aria-label="Semana ${w}">${semana(p,w).map((v,d) => `<i class="${v>0?'on':''}${d===5?' sab':''}"></i>`).join('')}</span></td>`).join('')}
+      <td class="c num">${sab ? sab + '/4' : '<span class="mut">0</span>'}</td>
+      <td><button class="linkbtn" data-ed="1">${PODE ? 'editar' : 'ver'}</button></td></tr>`;
+  }).join('') || '<tr><td colspan="9" class="mut">Ninguém encontrado.</td></tr>';
+  $('pRows').querySelectorAll('[data-ed]').forEach(b => b.onclick = () => abrePessoa(PESSOAS[b.closest('tr').dataset.id]));
+}
+$('pSetor').onchange = e => { eSetor = e.target.value; gravaLS('setor', eSetor); renderPessoas(); };
+$('pBusca').oninput = renderPessoas; $('pInat').onchange = renderPessoas;
+
+let pEd = null;
+function abrePessoa(p){
+  pEd = p || null;
+  $('dpTit').textContent = p ? titulo(p.nome) : 'Novo colaborador';
+  $('dpNome').value = p ? p.nome : ''; $('dpFunc').value = p && p.funcao !== 'Não informado' ? p.funcao : '';
+  $('dpSetor').value = p ? p.setor : eSetor; $('dpSub').value = p ? p.subsetor : ((SETORES[eSetor].subsetores||[])[0] || '');
+  $('dpMarc').value = p && p.marcacao || ''; $('dpObs').value = p && p.obs || ''; $('dpAtivo').checked = p ? p.ativo !== false : true;
+  $('dlFuncs').innerHTML = [...new Set(Object.values(PESSOAS).map(x => x.funcao))].sort().map(f => `<option value="${esc(f)}">`).join('');
+  const subsDl = () => { $('dlSubs').innerHTML = ((SETORES[$('dpSetor').value]||{}).subsetores || []).map(s => `<option value="${esc(s)}">`).join(''); };
+  $('dpSetor').onchange = subsDl; subsDl();
+  $('dpInfo').textContent = p ? 'Novo colaborador entra com a jornada padrão de segunda a sexta nas 4 semanas; ajuste na aba Escala.' : 'Entra com jornada padrão de segunda a sexta nas 4 semanas; ajuste na aba Escala.';
+  if(p && p.alterado_em){ const quando = new Date(p.alterado_em).toLocaleString('pt-BR', {day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit'}); $('dpInfo').textContent = 'Última alteração em ' + quando + '.'; nomeQuem(p.alterado_por).then(n => { if(n) $('dpInfo').textContent = 'Última alteração em ' + quando + ' por ' + n + '.'; }); }
+  [...$('fPessoa').elements].forEach(el => { if(el.value !== 'cancel') el.disabled = !PODE; });
+  $('dlgPessoa').showModal();
+}
+$('pNovo').onclick = () => abrePessoa(null);
+$('fPessoa').addEventListener('submit', async e => {
+  if(e.submitter && e.submitter.value === 'cancel') return;
+  const nome = $('dpNome').value.trim().replace(/\s+/g, ' ').toUpperCase();
+  if(!nome){ e.preventDefault(); toast('Informe o nome.'); return; }
+  const setor = $('dpSetor').value, sub = ($('dpSub').value.trim() || nomeSetor(setor)).toUpperCase();
+  const dados = {nome, funcao: ($('dpFunc').value.trim().toUpperCase() || 'Não informado'), setor, subsetor: sub,
+                 marcacao: $('dpMarc').value.trim() || null, obs: $('dpObs').value.trim() || null, ativo: $('dpAtivo').checked};
+  try{
+    if(pEd){ await gravaPessoa(pEd.id, dados); toast('Colaborador salvo.'); }
+    else{
+      const j = jornada(), s = [j,j,j,j,j,0,0];
+      dados.modelo = {s1:s, s2:s, s3:s, s4:s};
+      await DB.collection('colaboradores').add(Object.assign(dados, carimbo())); toast('Colaborador incluído.');
+    }
+    const st = SETORES[setor];
+    if(st && !(st.subsetores||[]).includes(sub)){ const cod = eSetor; eSetor = setor; await gravaSetor({subsetores: (st.subsetores||[]).concat(sub).sort()}); eSetor = cod; }
+  }catch(err){ falha(err); }
+});
+
+/* ---------------------------------------------------------- parâmetros */
+function renderRegras(){
+  const g = GERAL || {};
+  $('gMeta').value = String((+g.meta_semanal_min || 2520) / 60).replace('.', ',');
+  $('gJorn').value = hm(jornada()).padStart(5, '0'); $('gInt').value = +g.intervalo_min || 60;
+  $('gTeto').value = hm(teto()).padStart(5, '0'); $('gEnt').value = g.entrada_padrao || '08:00'; $('gVal').value = g.validacao || '';
+  ['gMeta','gJorn','gInt','gTeto','gEnt','gVal','gSalvar','gPendNova','gPendAdd'].forEach(id => $(id).disabled = !PODE);
+  $('gPend').innerHTML = (g.pendencias || []).map((t,i) => `<li>${esc(t)} ${PODE?`<button class="linkbtn" data-ok="${i}">resolvida</button>`:''}</li>`).join('') || '<li class="mut">Nenhuma pendência geral.</li>';
+  $('gPend').querySelectorAll('[data-ok]').forEach(b => b.onclick = () => gravaGeral({pendencias: (g.pendencias||[]).filter((_,i) => i !== +b.dataset.ok)}, 'Pendência resolvida.'));
+}
+let filaGeral = Promise.resolve();
+function gravaGeral(patch, msg){
+  filaGeral = filaGeral.then(() => DB.doc('config/geral').update(Object.assign(patch, carimbo()))).then(() => { if(msg) toast(msg); }).catch(falha);
+  return filaGeral;
+}
+$('gSalvar').onclick = () => {
+  const metaH = parseFloat($('gMeta').value.replace(',', '.')), j = hmToMin($('gJorn').value), t = hmToMin($('gTeto').value);
+  if(!(metaH > 0) || !j || !t){ toast('Confira a meta, a jornada e o teto: todos precisam ter valor.'); return; }
+  gravaGeral({meta_semanal_min: Math.round(metaH * 60), jornada_dia_min: j, intervalo_min: +$('gInt').value || 0, jornada_max_dia_min: t,
+              entrada_padrao: $('gEnt').value || '08:00', validacao: $('gVal').value.trim()}, 'Parâmetros salvos.');
+};
+$('gPendAdd').onclick = () => { const t = $('gPendNova').value.trim(); if(!t) return; gravaGeral({pendencias: ((GERAL||{}).pendencias||[]).concat(t)}, 'Pendência adicionada.').then(() => $('gPendNova').value = ''); };
+
+/* ---------------------------------------------------------- quem alterou */
+async function nomeQuem(id){
+  if(!id || !USER) return null;
+  try{ const ps = await USER.profiles([id]); return (ps && ps[id] && ps[id].name) || null; }catch(e){ return null; }
+}
+
+/* ---------------------------------------------------------- dados ao vivo */
+let redesenho = 0;
+function agenda(){ cancelAnimationFrame(redesenho); redesenho = requestAnimationFrame(() => { preencheSelects(); if(aba !== 'setores') sRasc = null; renderAba(); }); }
+
+async function inicia(){
+  const c = window.claude;
+  DB = c && c.use ? await c.use('db') : null;
+  if(!DB){ status('err', 'Sem conexão'); $('carga').textContent = 'Os dados da escala só abrem no claude.ai, com a sua conta. Entre e recarregue esta página.'; return; }
+  USER = await c.use('user');
+  if(USER){
+    try{ MEU_ID = await USER.id(); }catch(e){}
+    try{ const w = await USER.can('data.write'); if(w === false) PODE = false; }catch(e){}
+  }
+  const timer = setTimeout(() => { if(!pronto()){ status('err', 'Sem resposta'); $('carga').textContent = 'Os dados ainda não chegaram. Confira a conexão; a página continua tentando.'; } }, 10000);
+  const fim = () => { if(pronto()){ clearTimeout(timer); status('on', PODE ? 'Ao vivo' : 'Ao vivo · leitura'); } };
+  const erro = e => { clearTimeout(timer); status('err', 'Erro ao ler'); if(e && e.code === 'revoked') $('carga').textContent = 'O acesso a este portal mudou. Recarregue a página.'; };
+  DB.doc('config/geral').onSnapshot(s => { GERAL = s.exists ? s.data() : null; carregou.geral = true; fim(); agenda(); }, erro);
+  DB.collection('setores').onSnapshot(q => { SETORES = {}; q.docs.forEach(d => SETORES[d.id] = Object.assign({codigo:d.id}, d.data())); carregou.setores = true; fim(); agenda(); }, erro);
+  DB.collection('colaboradores').limit(1000).onSnapshot(q => { PESSOAS = {}; q.docs.forEach(d => PESSOAS[d.id] = Object.assign({id:d.id}, d.data())); carregou.pessoas = true; fim(); agenda(); }, erro);
+}
+mostraAba(aba);
+inicia();
+})();
+</script>

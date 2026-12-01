@@ -17,11 +17,23 @@ Base montada a partir da planilha `Escala_5x2.xlsx` (modelo ilustrativo de 4 sem
 
 Detalhes e pendências em [`docs/setores.md`](docs/setores.md).
 
+## Portal (artefato) — em uso agora
+Primeira versão do portal como artefato do claude.ai: https://claude.ai/artifact/Ngzp6vNE5C2yPNCM2oveyb
+(fonte: `portal/artefato/escala.html`). Os dados ficam no banco do próprio artefato, carregados da planilha:
+`config/geral` (parâmetros e pendências gerais), `setores/<CÓDIGO>` (funcionamento atual × 5x2, cobertura,
+subsetores, pendências) e `colaboradores/cNNN` (cadastro e modelo de 4 semanas em minutos por dia).
+
+Abas: **Visão geral** (alertas), **Escala** (clicar no dia alterna trabalho/folga; confere 42h, 2 folgas,
+teto diário, setor fechado e cobertura mínima), **Setores e horários**, **Colaboradores** e **Parâmetros**.
+Quem pode editar é definido no menu Compartilhar do artefato (Contribuidor ou acima edita; Leitor só consulta).
+
 ## Arquivos
 | Caminho | O que é |
 |---|---|
 | `supabase/migrations/20261201120000_escala_setores_v1.sql` | Tabelas (setor, subsetor, funcionamento atual × 5x2, cobertura, parâmetros, colaborador, modelo de 4 semanas) e dados iniciais |
 | `supabase/migrations/20261201120100_escala_carga_planilha.sql` | **Gerado**: colaboradores e modelo de 4 semanas da planilha |
+| `supabase/migrations/20261202120000_escala_portal_v1.sql` | Etapa seguinte (não aplicada): acessos por perfil (admin, rh, gestor, consulta), funções `escala_*`, histórico e loader do portal |
+| `portal/artefato/escala.html` | Portal em uso, publicado como artefato |
 | `scripts/importar_planilha.py` | Lê a planilha e gera a carga SQL, `dados/escala_planilha.json` e o protótipo |
 | `portal/prototipo/setores.html` | **Gerado**: protótipo da tela de setores, com os dados embutidos (abre direto no navegador) |
 | `portal/prototipo/setores.template.html` | Fonte do protótipo |
