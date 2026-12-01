@@ -1,0 +1,5628 @@
+[
+ {
+  "setor": "PRODUCAO",
+  "nome": "DIEGO DE SOUZA RAMPANI",
+  "marcacao": null,
+  "funcao": "SUPERVISOR DE ALMOXARIFADO",
+  "subsetor": "ALMOXARIFADO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "VINICIUS ALKMIM DIAS",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE ALMOXARIFADO",
+  "subsetor": "ALMOXARIFADO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "VITOR OLIVEIRA BONIZOLI",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE ALMOXARIFADO",
+  "subsetor": "ALMOXARIFADO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "GABRIEL GALINDO KRUGER",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE ALMOXARIFADO",
+  "subsetor": "ALMOXARIFADO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "DAIANE SANTOS SILVA",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "AGNALDO APARECIDO BARBOSA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ANA CRISTINA BATISTA DE SOUSA",
+  "marcacao": "17/11",
+  "funcao": "AUXILIAR DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "DAYANE DE MELO PEREIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JANE KELEY BATISTA TEIXEIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JOELMA GOMES DE OLIVEIRA",
+  "marcacao": "17/01",
+  "funcao": "AUXILIAR DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "REGINA GOMES PESSOA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ROSEMEIRE APARECIDA CAETANO RODRIGUES",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LIMPEZA",
+  "subsetor": "HIGIENIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "GABRIELA CHAVONI DA SILVA",
+  "marcacao": null,
+  "funcao": "FARMACEUTICA",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "BEATRIZ MARTINS XAVIER",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "DANIELA APARECIDA DE SOUSA",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "FRANCIELE ADRIANA BIRAL DA SILVA",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JOAO OTAVIO PEREIRA CAPELOTO",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "MARIA JULIA BRAZ",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "MONIKE MAYRA DA SILVA DESTEFANI",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "MELISSA LIMEIRA DE ARAUJO",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE FICHA",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "KAILANY RAISSA SILVA COTRIN",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "KAROLINE DOMINGOS FERRI",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "LUANY SOARES MIRANDA",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "RODRIGO WILLIAM DA SILVA MONTEIRO",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "FICHA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "GREICIELLE DE FATIMA VINHAIS SILVA",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE PRODUÇÃO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ADRIANA APARECIDA B. DO NASCIMENTO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ALINE GREGORIO DO NASCIMENTO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "DIELE AVILA PEREIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "NICOLY LUIZ MANGUEIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "SILMARA LIMA MALACHIAS",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "TAIRINI KETHELEN CAMARGO DE QUADROS",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "THAIEME AMANDA DE SOUZA OLIVEIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "TIAGO GABRIEL DOS SANTOS AMARAL",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "VANESSA CRISTINA NASCIMENTO OLIVEIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "GIOVANNA RAMOS GOES",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "PESAGEM",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "MARIA SIMONE DA SILVA FRANZÃO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "HOMOGENEIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ADRIANA DEYSE SILVA VIDAL",
+  "marcacao": "10/11",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "HOMOGENEIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "VANESSA CRISTINA PIROLO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "HOMOGENEIZAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "MARLI DANTAS DOS REIS",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE PRODUÇÃO",
+  "subsetor": "DIFERENCIADOS",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ANA CAROLINE MARTINS NAZARETH",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "DIFERENCIADOS",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "BRUNA NATALY CAZANOVA MARTINEZ RIBEIRO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "DIFERENCIADOS",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "DENISE CRISTIANE DUTRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "DIFERENCIADOS",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "CLAUDIA RENATA CONDONHO",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE PRODUÇÃO",
+  "subsetor": "EXTERNO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ADRIANA PEREIRA RAMOS",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "EXTERNO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "SUELEN CRISTINE RODRIGUES SOARES CASALE",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "EXTERNO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "CARLA KAOANA DE OLIVEIRA",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE PRODUÇÃO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "MILENA DOS SANTOS UBINSKI",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE PRODUÇÃO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ANDRESSA AMARAL DE CARVALHO PRATES",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ANELIANE DA SILVA LOPES",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JOAO VICTOR DE COSTA FRANCISCO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "MOISES MONTEIRO ALVES PEREIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "NATALIA DA SILVA SENA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "RAFAEL CAETANO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "RÓTULO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "DULCINETE GALANDE AMARAL",
+  "marcacao": "20/12",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "CONFERÊNCIA PESO MÉDIO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "KAREEN LEE KEKO HOSHINO DA COSTA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "CONFERÊNCIA PESO MÉDIO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JULIA FERLA GOMES",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "CONFERÊNCIA PESO MÉDIO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "REBECA - ADMISSÃO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "CONFERÊNCIA PESO MÉDIO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ELISABETH - ADMISSÃO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "CONFERÊNCIA PESO MÉDIO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "TALITA - TESTE OK",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "CONFERÊNCIA PESO MÉDIO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JULIANA MEGUMI NODA",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE PRODUÇÃO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "KARINE SOUSA DA SILVA",
+  "marcacao": "19/01",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "ANA PAULA MIDORI MATUURA BUENO",
+  "marcacao": "27/12",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "CLAUDIA DAS DORES DOS SANTOS",
+  "marcacao": "17/11",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "GEOVANI APARECIDO ROCHA MONTEIRO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "HUGO ROCHA CELESTINO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JHONY MASSANORI OHASHI",
+  "marcacao": "20/12",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "KEITHY CHRISTIAN MORAES SCARABELI",
+  "marcacao": "13/12",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "LETICIA APARECIDA ANTONIEL DE OLIVEIRA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "LORENA BEATRIZ FRATTA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "LORRAINE DOS SANTOS SILVA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "NAARA LEOCADIO LOPES",
+  "marcacao": "19/01",
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "RHUAN MORANTE",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "VANESSA BATISTA DA SILVA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "VANIA LOPEZ FUKUSHIMA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "PRODUCAO",
+  "nome": "JACKELINE - ADMISSÃO",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATORIO",
+  "subsetor": "MANIPULAÇÃO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOGISTICA",
+  "nome": "GLAUCIA CERONI RIBEIRO",
+  "marcacao": null,
+  "funcao": "COORDENADOR DE LOGISTICA",
+  "subsetor": "LOGISTICA",
+  "semanas": [
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOGISTICA",
+  "nome": "ELIZEU EDSON CAETANO",
+  "marcacao": null,
+  "funcao": "MOTOBOY",
+  "subsetor": "LOGISTICA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOGISTICA",
+  "nome": "RENAN DE OLIVEIRA ALVES",
+  "marcacao": null,
+  "funcao": "MOTOBOY",
+  "subsetor": "LOGISTICA",
+  "semanas": [
+   [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOGISTICA",
+  "nome": "EDMAR LUIS ALTOE",
+  "marcacao": null,
+  "funcao": "SEDEX",
+  "subsetor": "LOGISTICA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOGISTICA",
+  "nome": "MATHEUS LEONARDO JANUARIO PIRES",
+  "marcacao": null,
+  "funcao": "SEDEX",
+  "subsetor": "LOGISTICA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOGISTICA",
+  "nome": "GUILHERME OLIVEIRA DE QUEIROZ",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LOGISTICA",
+  "subsetor": "LOGISTICA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "GIOVANNA CAMILY SANTOS SILVA",
+  "marcacao": null,
+  "funcao": "AUXILIAR ADMINITRATIVO",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "ZULEIKA PERI",
+  "marcacao": null,
+  "funcao": "GERENTE FINANCEIRO",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "ALANA CATARINA DE SOUZA PEREIRA",
+  "marcacao": null,
+  "funcao": "SUPERVISORA DE CAIXA",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "MICHELE SANTIAGO DE OLIVEIRA",
+  "marcacao": null,
+  "funcao": "GERENTE ADMINSITRATIVO",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "JARDEL WILLIAN SARAIVA MUNIZ",
+  "marcacao": null,
+  "funcao": "COORDENADOR DE COMPRAS",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "JANAINA APARECIDA ALVES B. TAVARES",
+  "marcacao": null,
+  "funcao": "COORDENADOR DE RH",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "MEIZZE VALERIA ROCHA",
+  "marcacao": null,
+  "funcao": "GERENTE DE QUALIDADE",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "KATIA TEIXEIRA DA SILVA",
+  "marcacao": null,
+  "funcao": "AUXILIAR DE LABORATÓRIO",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "GABRIEL LUCA VIOTTO DOS SANTOS",
+  "marcacao": null,
+  "funcao": "Não informado",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "BRUNA CODEA MIRANDA",
+  "marcacao": null,
+  "funcao": "VISITADORA",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "ELAINE CRISTINA DE OLIVEIRA SILVA",
+  "marcacao": null,
+  "funcao": "VISITADORA",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "GIGLIOLA GIULIANA SANCHEZ GALLEGO ALBERTON",
+  "marcacao": null,
+  "funcao": "VISITADORA",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "MARIA APARECIDA GIUFRIDA",
+  "marcacao": null,
+  "funcao": "VISITADORA",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "ADMINISTRATIVO",
+  "nome": "TALYTA GABRYELA NEVES FERREIRA",
+  "marcacao": null,
+  "funcao": "VISITADORA",
+  "subsetor": "ADMINISTRATIVO",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "GILIARDE FARIA CARVALHO",
+  "marcacao": null,
+  "funcao": "GERENTE COMERCIAL",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "ARIOSWALDO NORBERTO FIALHO",
+  "marcacao": null,
+  "funcao": "ANALISTA COMERCIAL",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "ISABELA DA SILVA GONÇALVES",
+  "marcacao": null,
+  "funcao": "ORÇAMENTISTA",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "KARLA SIMONE DOS SANTOS LOPES",
+  "marcacao": null,
+  "funcao": "ORÇAMENTISTA",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "PEDRO HENRIQUE SANTOS E SILVA",
+  "marcacao": "17/01",
+  "funcao": "ORÇAMENTISTA",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "ARILTON GOLÇAVES DOS SANTOS JUNIOR",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "JOAO VALERIO COUTO JUNIOR",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "MATHEUS FRANCO DE OLIVEIRA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "ANGEL RODRIGUES DA COSTA SILVA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "ARIADINE PRISCILA FIGUEIRA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "CAMILA CAMURCI XAVIER",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "LUANA APARECIDA MACELINO",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "MARIA CAROLINA OLIVEIRA GOMES",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "NICOLE BETIATI DA SILVA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "THAIS SANTOS SANTIAGO",
+  "marcacao": "17/01",
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "NATHAN PERIN BRANCO",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "RAPHAEL",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "MARIA AMELIA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "BRUNA CODEA MIRANDA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "COMERCIAL_ONLINE",
+  "nome": "DAVID MALAQUIAS DA SILVA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "COMERCIAL ONLINE",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ],
+  "obs": "Semana(s) 1 sem nome na planilha; atribuída(s) pela posição na lista"
+ },
+ {
+  "setor": "LOJA",
+  "nome": "GISLEIA DA SILVA",
+  "marcacao": null,
+  "funcao": "GERENTE COMERCIAL",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "GUILHERME NASCIMENTO VIEIRA",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "MATHEUS HENRIQUE THOMAZ",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "GRACIELE MARQUES GOMES",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "NEYRIANE SILVA CARLOS",
+  "marcacao": null,
+  "funcao": "VENDEDOR",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "POLIANE MARTINS SOUZA",
+  "marcacao": "10/01",
+  "funcao": "VENDEDOR",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "YASMIN DOS SANTOS DUARTE",
+  "marcacao": "17/11",
+  "funcao": "VENDEDOR",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "ANA PRISCILA SILVA BONFIM",
+  "marcacao": "29/11",
+  "funcao": "RETIRADA",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "CAMILA DOS SANTOS REATTO",
+  "marcacao": null,
+  "funcao": "RETIRADA",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ },
+ {
+  "setor": "LOJA",
+  "nome": "MARIA EDUARDA MARQUES DOS SANTOS",
+  "marcacao": null,
+  "funcao": "RETIRADA",
+  "subsetor": "LOJA",
+  "semanas": [
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ]
+  ]
+ }
+]

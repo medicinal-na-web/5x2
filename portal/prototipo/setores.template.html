@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escala 5x2 · Setores</title>
+<style>
+:root{
+  --bg:#f3f5f7; --card:#fff; --ink:#14191f; --mut:#5f6b76; --line:#dde3e8;
+  --brand:#1f5f8b; --brand2:#2a78ad; --soft:#e6eef5;
+  --ok:#1f7a4d; --okbg:#e5f3ec; --warn:#a15a10; --warnbg:#fbf0e2; --err:#b3261e; --errbg:#fbe9e7;
+  --work:#1f5f8b; --off:#e3e7eb;
+  --shadow:0 1px 2px rgba(20,25,31,.06),0 8px 24px rgba(20,25,31,.06); --radius:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1418; --card:#171e24; --ink:#e6ebef; --mut:#93a0ab; --line:#2a343d;
+  --brand:#4f97c9; --brand2:#6fb0dc; --soft:#1d2a35;
+  --ok:#5fc08f; --okbg:#173327; --warn:#e2a35c; --warnbg:#3a2a17; --err:#f08a80; --errbg:#3d1d1a;
+  --work:#4f97c9; --off:#2a343d; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0f1418; --card:#171e24; --ink:#e6ebef; --mut:#93a0ab; --line:#2a343d;
+  --brand:#4f97c9; --brand2:#6fb0dc; --soft:#1d2a35;
+  --ok:#5fc08f; --okbg:#173327; --warn:#e2a35c; --warnbg:#3a2a17; --err:#f08a80; --errbg:#3d1d1a;
+  --work:#4f97c9; --off:#2a343d; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25); color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:15px; line-height:1.45}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1240px; margin:0 auto; padding:12px 16px 32px; display:flex; flex-direction:column; gap:12px}
+header{background:var(--card); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5}
+header .in{max-width:1240px; margin:0 auto; padding:8px 16px; display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between}
+.brand{display:flex; align-items:center; gap:10px} .dot{width:10px; height:10px; border-radius:50%; background:var(--brand)}
+.brand b{display:block; font-size:15px} .brand small{color:var(--mut); font-size:12px}
+.kpis{display:flex; gap:6px; flex-wrap:wrap}
+.kpi{background:var(--bg); border:1px solid var(--line); border-radius:999px; padding:2px 11px; display:flex; gap:6px; align-items:baseline; white-space:nowrap}
+.kpi small{color:var(--mut); font-size:10px; font-weight:700; letter-spacing:.04em; text-transform:uppercase}
+.kpi b{font-size:14px; font-variant-numeric:tabular-nums}
+.mut{color:var(--mut)}
+.aviso{background:var(--warnbg); color:var(--ink); border-radius:10px; padding:8px 12px; font-size:13px}
+.aviso b{color:var(--warn)}
+.setores{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px}
+.st{all:unset; box-sizing:border-box; cursor:pointer; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:12px; display:flex; flex-direction:column; gap:6px}
+.st:focus-visible{outline:2px solid var(--brand2); outline-offset:2px}
+.st[aria-pressed="true"]{border-color:var(--brand); box-shadow:0 0 0 1px var(--brand),var(--shadow)}
+.st h3{font-size:15px} .st .n{font-size:26px; font-weight:700; line-height:1.1; font-variant-numeric:tabular-nums}
+.st .n small{font-size:12px; font-weight:600; color:var(--mut)}
+.semana{display:flex; gap:3px}
+.semana i{font-style:normal; font-size:10px; font-weight:700; width:22px; text-align:center; padding:2px 0; border-radius:4px; background:var(--off); color:var(--mut)}
+.semana i.on{background:var(--work); color:#fff} .semana i.q{background:var(--warnbg); color:var(--warn)}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:14px; display:flex; flex-direction:column; gap:10px; min-width:0}
+.card h2{font-size:17px} .card h3{font-size:14px}
+.grid2{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:12px}
+@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.tw{overflow-x:auto; border:1px solid var(--line); border-radius:10px}
+table{border-collapse:separate; border-spacing:0; width:100%; font-size:13px}
+th{background:var(--soft); color:var(--mut); font-size:11.5px; font-weight:700; text-align:left; padding:6px 8px; white-space:nowrap; border-bottom:1px solid var(--line)}
+td{padding:5px 8px; border-bottom:1px solid var(--line); white-space:nowrap; font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+td.c,th.c{text-align:center}
+.chip{display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--soft); color:var(--ink); white-space:nowrap}
+.chip.ok{background:var(--okbg); color:var(--ok)} .chip.warn{background:var(--warnbg); color:var(--warn)} .chip.err{background:var(--errbg); color:var(--err)}
+.chips{display:flex; flex-wrap:wrap; gap:6px}
+.chips button{font:inherit; font-size:12px; font-weight:600; cursor:pointer; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:3px 10px}
+.chips button[aria-pressed="true"]{background:var(--brand); border-color:var(--brand); color:#fff}
+.chips button b{font-variant-numeric:tabular-nums; margin-left:4px; opacity:.8}
+.heat{font-weight:700}
+.pend{margin:0; padding-left:18px; font-size:13px; display:flex; flex-direction:column; gap:4px}
+.row{display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:space-between}
+input[type=search]{font:inherit; font-size:13px; padding:6px 10px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); min-width:200px}
+.dias{display:inline-flex; gap:2px; vertical-align:middle}
+.dias i{width:9px; height:14px; border-radius:2px; background:var(--off)} .dias i.on{background:var(--work)}
+.dias i.sab{outline:1px solid var(--warn); outline-offset:-1px}
+.leg{display:flex; gap:12px; flex-wrap:wrap; font-size:11.5px; color:var(--mut); align-items:center}
+.leg .dias i{display:inline-block}
+.tag{font-size:10.5px; font-weight:700; color:var(--warn)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="brand"><span class="dot"></span><div><b>Escala 5x2 · Setores</b><small>Protótipo: dados da planilha Escala_5x2.xlsx</small></div></div>
+  <div class="kpis" id="kpis"></div>
+</div></header>
+
+<main class="wrap">
+  <p class="aviso"><b>Validação pendente:</b> horários e cobertura são provisórios. Antes de implantar, confirmar a legislação, a convenção coletiva e o horário real de cada setor.</p>
+  <section class="setores" id="setores" aria-label="Setores"></section>
+
+  <section class="grid2">
+    <div class="card">
+      <div class="row"><h2 id="tFunc">Funcionamento</h2><span class="leg"><span class="chip ok">confirmado</span><span class="chip warn">provisório</span><span class="chip err">a confirmar</span></span></div>
+      <div class="tw"><table><thead><tr><th>Dia</th><th>Atual</th><th>Novo (5x2)</th><th>Intervalo</th><th>Situação</th></tr></thead><tbody id="func"></tbody></table></div>
+      <p class="mut" style="font-size:12px">O horário atual ainda não está na planilha. Ele entra pelo portal, para comparar com o novo.</p>
+    </div>
+    <div class="card">
+      <h2>Presentes por dia</h2>
+      <p class="mut" style="font-size:12px">Modelo de 4 semanas da planilha, sem datas. Cada dia trabalhado tem 8h24.</p>
+      <div class="tw"><table><thead><tr><th>Semana</th><th class="c">Seg</th><th class="c">Ter</th><th class="c">Qua</th><th class="c">Qui</th><th class="c">Sex</th><th class="c">Sáb</th><th class="c">Dom</th></tr></thead><tbody id="pres"></tbody></table></div>
+      <div id="cob"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="row"><h2 id="tCol">Colaboradores</h2><input type="search" id="busca" placeholder="Buscar nome ou função" aria-label="Buscar colaborador"></div>
+    <div class="chips" id="subs"></div>
+    <div class="leg"><span><span class="dias"><i class="on"></i></span> trabalha</span><span><span class="dias"><i></i></span> folga</span><span><span class="dias"><i class="on sab"></i></span> sábado trabalhado</span></div>
+    <div class="tw"><table><thead><tr><th>Colaborador</th><th>Função</th><th>Subsetor</th><th>Sem 1</th><th>Sem 2</th><th>Sem 3</th><th>Sem 4</th><th class="c">Sábados</th></tr></thead><tbody id="cols"></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Pendências para fechar os setores</h2>
+    <ul class="pend" id="pend"></ul>
+  </section>
+</main>
+
+<script>
+const PESSOAS = /*DADOS*/[];
+const DIAS = ['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
+const SETORES = [
+  {cod:'PRODUCAO', nome:'Produção'}, {cod:'ADMINISTRATIVO', nome:'Administrativo'},
+  {cod:'COMERCIAL_ONLINE', nome:'Comercial Online'}, {cod:'LOJA', nome:'Loja'}, {cod:'LOGISTICA', nome:'Logística'}
+];
+// Funcionamento na 5x2 — mesmo conteúdo de escala_funcionamento (migration 20261201120000)
+const P = (a,f,i1,i2,s,o) => ({aberto:true,abre:a,fecha:f,int:i1?i1+'–'+i2:null,sit:s||'provisorio',obs:o});
+const F = (s,o) => ({aberto:false,sit:s||'a_confirmar',obs:o});
+const Q = (o,ab) => ({aberto:ab===undefined?null:ab,sit:'a_confirmar',obs:o});
+const semana = (seg) => [seg,seg,seg,seg,seg];
+const FUNC = {
+  PRODUCAO: [...semana(P('08:00','17:24','12:00','13:00')), Q('Sem escala no sábado na planilha'), F()],
+  ADMINISTRATIVO: [...semana(P('08:00','17:24','12:00','13:00')), Q('Sem escala no sábado na planilha'), F()],
+  COMERCIAL_ONLINE: [P('08:00','17:24','12:00','13:00'),P('08:00','17:24','12:00','13:00'),P('08:00','17:24','12:00','13:00'),P('08:00','17:24','12:00','13:00'),
+    P('09:36','20:00','13:00','15:00','provisorio','Sexta: entrada 9h36, intervalo de 2h, fecha 20h'), Q('Planilha tem 1 vendedor no sábado da semana 1'), F()],
+  LOJA: [...semana(Q('Horário a confirmar',true)), Q('Jornada de 8h24 (provisório)',true), F()],
+  LOGISTICA: [...semana(Q('Horário a confirmar',true)), Q('Jornada de 8h24 (provisório)',true), F()],
+};
+const COB = {
+  LOJA: ['Gerente da loja: todos os sábados', 'Retirada: sábado livre (provisório), mas a planilha põe retirada no sábado nas semanas 1 e 2'],
+  LOGISTICA: ['Sábado: 3 pessoas, em alternância'],
+};
+const PEND = {
+  GERAL: [
+    'Horário de funcionamento <b>atual</b> de cada setor, para comparar com o novo.',
+    'Meta de <b>42h efetivas</b> e intervalo de 1h ainda são hipóteses: confirmar com a convenção coletiva.',
+    'O que significa a data entre parênteses ao lado de alguns nomes (ex.: “(17/11)”): admissão, férias ou desligamento?',
+  ],
+  PRODUCAO: ['10 pessoas da Ficha sem função informada.', '4 nomes ainda em admissão/teste (Rebeca, Elisabeth, Talita, Jackeline): entram na escala já ou só após a contratação?', 'Sábado: a Produção fica fechada mesmo?', 'Subsetor “Externo” (3 pessoas): confirmar se segue o horário da Produção.'],
+  ADMINISTRATIVO: ['1 pessoa sem função informada.', '5 visitadoras estão no Administrativo: seguem o horário 8h–17h24?'],
+  COMERCIAL_ONLINE: ['Nomes incompletos: “Raphael” e “Maria Amelia”.', 'Semana 1: um vendedor sem nome na planilha. Pela posição na lista, foi atribuído a David Malaquias da Silva.', 'Sexta até 20h: o setor inteiro muda de turno ou só parte da equipe?', 'Sábado: abre ou não? Na semana 1, um vendedor trabalha no sábado.'],
+  LOJA: ['Horário de abertura e fechamento (seg–sáb).', 'Duração real do sábado (hoje 8h24, provisório).', 'Retirada no sábado: a regra diz “livre”, mas a planilha escala retirada nas semanas 1 e 2.'],
+  LOGISTICA: ['Horário de abertura e fechamento (seg–sáb).', 'Duração real do sábado (hoje 8h24, provisório).'],
+};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const titulo = s => s.toLowerCase().replace(/(^|\s)(\p{L})/gu, (m,a,b) => a + b.toUpperCase()).replace(/\b(De|Da|Do|Dos|Das|E)\b/g, m => m.toLowerCase());
+let atual = 'PRODUCAO', sub = null;
+
+function sitChip(s){ return {confirmado:'<span class="chip ok">confirmado</span>', provisorio:'<span class="chip warn">provisório</span>', a_confirmar:'<span class="chip err">a confirmar</span>'}[s]; }
+function diasAbertos(cod){ return FUNC[cod].map(d => d.aberto); }
+
+function kpis(){
+  const sabs = PESSOAS.filter(p => p.semanas.some(s => s && s[5])).length;
+  $('kpis').innerHTML = [
+    ['Setores', SETORES.length], ['Colaboradores', PESSOAS.length], ['Meta', '42h/sem'], ['Jornada', '8h24/dia'], ['Com sábado', sabs]
+  ].map(([k,v]) => `<span class="kpi"><small>${k}</small><b>${v}</b></span>`).join('');
+}
+
+function cards(){
+  $('setores').innerHTML = SETORES.map(s => {
+    const n = PESSOAS.filter(p => p.setor === s.cod).length;
+    const subs = new Set(PESSOAS.filter(p => p.setor === s.cod).map(p => p.subsetor)).size;
+    const ab = diasAbertos(s.cod);
+    return `<button class="st" data-cod="${s.cod}" aria-pressed="${s.cod===atual}">
+      <h3>${s.nome}</h3>
+      <div class="n">${n} <small>colaboradores${subs>1?` · ${subs} subsetores`:''}</small></div>
+      <div class="semana" aria-label="Dias de funcionamento">${DIAS.map((d,i) => `<i class="${ab[i]===true?'on':ab[i]===null?'q':''}" title="${d}: ${ab[i]===true?'aberto':ab[i]===null?'a definir':'fechado'}">${d[0]}</i>`).join('')}</div>
+    </button>`;
+  }).join('');
+  document.querySelectorAll('.st').forEach(b => b.onclick = () => { atual = b.dataset.cod; sub = null; render(); });
+}
+
+function funcionamento(){
+  const nome = SETORES.find(s => s.cod === atual).nome;
+  $('tFunc').textContent = 'Funcionamento · ' + nome;
+  $('func').innerHTML = FUNC[atual].map((d,i) => `<tr>
+    <td><b>${DIAS[i]}</b></td>
+    <td class="mut">não informado</td>
+    <td>${d.aberto===false ? '<span class="mut">fechado</span>' : d.abre ? `${d.abre} – ${d.fecha}` : d.aberto ? '<span class="mut">aberto, horário a definir</span>' : '<span class="mut">a definir</span>'}${d.obs?`<div class="tag">${esc(d.obs)}</div>`:''}</td>
+    <td>${d.int || '<span class="mut">—</span>'}</td>
+    <td>${sitChip(d.sit)}</td></tr>`).join('');
+}
+
+function presenca(){
+  const ps = PESSOAS.filter(p => p.setor === atual && (!sub || p.subsetor === sub));
+  const tot = ps.length;
+  $('pres').innerHTML = [0,1,2,3].map(w => {
+    const c = DIAS.map((_,d) => ps.filter(p => p.semanas[w] && p.semanas[w][d]).length);
+    return `<tr><td><b>Semana ${w+1}</b></td>${c.map(v => {
+      const a = tot ? v/tot : 0;
+      return `<td class="c heat" style="background:color-mix(in srgb, var(--work) ${Math.round(a*55)}%, transparent);${a>.5?'color:#fff':''}">${v||'<span class="mut">0</span>'}</td>`;
+    }).join('')}</tr>`;
+  }).join('');
+  $('cob').innerHTML = COB[atual] ? `<h3>Regras de cobertura da planilha</h3><ul class="pend">${COB[atual].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>` : '<p class="mut" style="font-size:12px">Nenhuma regra de cobertura mínima definida ainda para este setor.</p>';
+}
+
+function colaboradores(){
+  const nome = SETORES.find(s => s.cod === atual).nome;
+  const doSetor = PESSOAS.filter(p => p.setor === atual);
+  const cont = {}; doSetor.forEach(p => cont[p.subsetor] = (cont[p.subsetor]||0) + 1);
+  const subs = Object.keys(cont).sort();
+  $('subs').innerHTML = subs.length > 1 ? `<button aria-pressed="${!sub}" data-s="">Todos<b>${doSetor.length}</b></button>` +
+    subs.map(s => `<button aria-pressed="${sub===s}" data-s="${esc(s)}">${esc(titulo(s))}<b>${cont[s]}</b></button>`).join('') : '';
+  $('subs').querySelectorAll('button').forEach(b => b.onclick = () => { sub = b.dataset.s || null; presenca(); colaboradores(); });
+  const q = $('busca').value.trim().toLowerCase();
+  const ps = doSetor.filter(p => (!sub || p.subsetor === sub) && (!q || (p.nome+' '+p.funcao).toLowerCase().includes(q)));
+  $('tCol').textContent = `Colaboradores · ${nome}${sub ? ' · ' + titulo(sub) : ''} (${ps.length})`;
+  $('cols').innerHTML = ps.map(p => {
+    const sab = p.semanas.filter(s => s && s[5]).length;
+    return `<tr>
+      <td><b>${esc(titulo(p.nome || 'sem nome'))}</b>${p.marcacao?` <span class="chip warn" title="Data entre parênteses na planilha">${p.marcacao}</span>`:''}${p.obs?` <span class="chip err" title="${esc(p.obs)}">!</span>`:''}</td>
+      <td>${p.funcao==='Não informado'?'<span class="chip err">não informada</span>':esc(titulo(p.funcao))}</td>
+      <td>${esc(titulo(p.subsetor))}</td>
+      ${p.semanas.map(s => `<td>${s ? `<span class="dias" aria-label="${s.map((t,i)=>DIAS[i]+(t?' trabalha':' folga')).join(', ')}">${s.map((t,i)=>`<i class="${t?'on':''}${t&&i===5?' sab':''}"></i>`).join('')}</span>` : '<span class="mut">—</span>'}</td>`).join('')}
+      <td class="c">${sab ? `<b>${sab}</b>/4` : '<span class="mut">0</span>'}</td></tr>`;
+  }).join('') || '<tr><td colspan="8" class="mut">Ninguém encontrado.</td></tr>';
+}
+
+function pendencias(){
+  const nome = SETORES.find(s => s.cod === atual).nome;
+  $('pend').innerHTML = PEND.GERAL.map(t => `<li>${t}</li>`).join('') + (PEND[atual]||[]).map(t => `<li><b>${nome}:</b> ${t}</li>`).join('');
+}
+
+function render(){ cards(); funcionamento(); presenca(); colaboradores(); pendencias(); }
+$('busca').oninput = colaboradores;
+kpis(); render();
+</script>
+</body>
+</html>
