@@ -1,6 +1,6 @@
 # Escala da Produção — proposta fechada
 
-75 pessoas, 42h semanais, 5x2. Regra por turno (planilha Escala_5x2_version_1).
+72 pessoas (2 a contratar), 42h semanais, 5x2. Regra por turno (planilha Escala_5x2_version_1_1).
 
 ## Horário atual × proposto (ter–sex)
 
@@ -17,8 +17,8 @@ Sábado não pode começar às 07:30: saída sexta 21:00 exige 11h de interjorna
 
 | Turno | Seg | Ter–Sex | Sáb | Folgas | Total |
 |---|---|---|---|---|---|
-| **Diurno (34)** | 08:00–18:00 (9h) | 07:30–16:45 (8h15) | folga | sáb + dom | 9h + 4 × 8h15 = 42h |
-| **Noturno (22)** | folga | 11:45–21:00 (8h15) | 08:00–18:00 (9h) | seg + dom | 4 × 8h15 + 9h = 42h |
+| **Diurno (33)** | 08:00–18:00 (9h) | 07:30–16:45 (8h15) | folga | sáb + dom | 9h + 4 × 8h15 = 42h |
+| **Noturno (26)** | folga | 11:45–21:00 (8h15) | 08:00–18:00 (9h) | seg + dom | 4 × 8h15 + 9h = 42h |
 | **Comercial (13)** | 08:00–17:24 | 08:00–17:24 | folga | sáb + dom | 5 × 8h24 = 42h |
 
 - Intervalo de 1h: diurno 12–13h; noturno 17–18h; seg e sáb no meio do dia.
@@ -43,8 +43,8 @@ Seg e sáb: farmacêutica única — manipulação pausa no intervalo dela ou h�
 | | Seg | Ter–Sex | Sáb |
 |---|---|---|---|
 | Funcionamento | 08–18h | 07:30–21h | 08–18h |
-| Equipe | diurno + comercial (47) | todos | noturno + 1 homogeneização (23) |
+| Equipe | diurno + comercial (46) | todos | noturno + 1 homogeneização (27) |
 
 ## Pendências
-- 6 vagas sem nome/turno (higienização, ficha, rótulo, 2 conferência, manipulação).
+- 2 vagas a contratar no noturno (conferência peso médio, manipulação).
 - Substituta de Gabriela/Monike em férias e faltas.
