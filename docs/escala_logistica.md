@@ -6,10 +6,10 @@
 
 | Grupo | Composição | Seg | Ter–Sex | Sáb | Folgas | Total |
 |---|---|---|---|---|---|---|
-| **A** | coordenação, 2 motoboys, 1 Sedex | 08:00–17:24 | 08:00–17:24 | folga | sáb + dom | 5 × 8h24 = 42h |
-| **B** | auxiliar, 1 motoboy, 1 Sedex | folga | 08:00–17:15 (8h15) | 08:00–18:00 (9h) | seg + dom | 4 × 8h15 + 9h = 42h |
+| **A** | coordenação, 2 motoboys, 1 Sedex | 08:00–18:00 | 08:00–18:00 | folga | sáb + dom | 5 × 8h24 = 42h |
+| **B** | auxiliar, 1 motoboy, 1 Sedex | folga | 08:00–17:30 (8h15) | 08:00–18:30 (9h) | seg + dom | 4 × 8h15 + 9h = 42h |
 
-Intervalo de 1h (12–13h). Sábado acompanha o horário da produção (08–18h).
+Almoço de no mínimo 1h15, ajustado para entrada e saída em hora cheia ou meia hora (ver docs/regras_escala.md). Grupo A: almoço 1h36; grupo B: 1h15 nos dias úteis e 1h30 no sábado.
 
 ## Cobertura
 

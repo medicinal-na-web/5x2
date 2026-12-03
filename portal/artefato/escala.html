@@ -173,7 +173,7 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
   <!-- RESUMO DAS ESCALAS -->
   <section data-pane="resumo" hidden>
     <div style="display:flex; flex-direction:column; gap:12px">
-      <p class="aviso"><b>Proposta:</b> escalas por setor, sem nomes. Todas fecham 42h por semana, no máximo 9h por dia, 11h de descanso entre jornadas e domingo livre. Jornada diferente entre semanas exige acordo de compensação.</p>
+      <p class="aviso"><b>Proposta:</b> escalas por setor, sem nomes. Todas fecham 42h por semana, no máximo 9h por dia, 11h de descanso entre jornadas e domingo livre. Almoço mínimo de 1h15, ajustado para entrada e saída em hora cheia ou meia hora. Jornada diferente entre semanas exige acordo de compensação.</p>
       <nav class="rs-nav" aria-label="Setores">
         <a href="#rs-prod">Produção</a><a href="#rs-rec">Recepção</a><a href="#rs-tel">Televendas</a><a href="#rs-log">Logística</a><a href="#rs-adm">Administrativo</a>
       </nav>
@@ -182,15 +182,15 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
         <h2>Produção <span class="chip ok">fechada</span></h2>
         <div class="kv">
           <div><small>Ter–sex</small><b>06:30–22:00</b></div>
-          <div><small>Segunda</small><b>06:30–16:30</b></div>
-          <div><small>Sábado</small><b>09:00–18:00</b></div>
-          <div><small>Turnos juntos</small><b>12:30–15:45</b></div>
+          <div><small>Segunda</small><b>06:30–17:00</b></div>
+          <div><small>Sábado</small><b>09:00–18:30</b></div>
+          <div><small>Turnos juntos</small><b>12:00–16:00</b></div>
         </div>
         <div class="tw"><table>
           <thead><tr><th>Turno</th><th>Seg</th><th>Ter–Sex</th><th>Sáb</th><th>Intervalo</th><th>Total</th></tr></thead>
           <tbody>
-            <tr><td class="t">Diurno</td><td class="num">06:30–16:30 · 9h</td><td class="num">06:30–15:45 · 8h15</td><td class="fg">folga</td><td class="num">11–12h</td><td class="num">42h</td></tr>
-            <tr><td class="t">Noturno</td><td class="fg">folga</td><td class="num">12:30–22:00 · 8h30</td><td class="num sab">09:00–18:00 · 8h</td><td class="num">18–19h</td><td class="num">42h</td></tr>
+            <tr><td class="t">Diurno</td><td class="num">06:30–17:00 · 9h</td><td class="num">06:30–16:00 · 8h15</td><td class="fg">folga</td><td class="num">1h15–1h30</td><td class="num">42h</td></tr>
+            <tr><td class="t">Noturno</td><td class="fg">folga</td><td class="num">12:00–22:00 · 8h30</td><td class="num sab">09:00–18:30 · 8h</td><td class="num">1h30</td><td class="num">42h</td></tr>
             <tr><td class="t">Comercial</td><td class="num">08:00–18:00</td><td class="num">08:00–18:00</td><td class="fg">folga</td><td class="num">12:00–13:36</td><td class="num">42h</td></tr>
           </tbody>
         </table></div>
@@ -206,14 +206,14 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
         <h2>Recepção (Loja) <span class="chip ok">fechada</span></h2>
         <div class="kv">
           <div><small>Seg–sex</small><b>07:30–19:00</b></div>
-          <div><small>Sábado</small><b>07:45–14:00</b></div>
+          <div><small>Sábado</small><b>07:30–14:00</b></div>
           <div><small>Quadro</small><b>2 cx · 3 balcão · 6 vend</b></div>
         </div>
         <div class="tw"><table>
           <thead><tr><th>Turno</th><th>Semana sem sábado</th><th>Semana com sábado</th><th>Intervalo</th><th>Caixa</th><th>Balcão</th><th>Vendedores</th></tr></thead>
           <tbody>
-            <tr><td class="t">Manhã</td><td class="num">07:20–16:44 · 8h24</td><td class="num">07:20–17:20 · 9h</td><td class="num">12–13h</td><td class="num c">1</td><td class="num c">1</td><td class="num c">3</td></tr>
-            <tr><td class="t">Tarde</td><td class="num">09:36–19:00 · 8h24</td><td class="num">09:00–19:00 · 9h</td><td class="num">14–15h</td><td class="num c">1</td><td class="num c">2</td><td class="num c">3</td></tr>
+            <tr><td class="t">Manhã</td><td class="num">07:30–17:30 · 8h24</td><td class="num">07:30–18:00 · 9h</td><td class="num">1h36 / 1h30</td><td class="num c">1</td><td class="num c">1</td><td class="num c">3</td></tr>
+            <tr><td class="t">Tarde</td><td class="num">09:00–19:00 · 8h24</td><td class="num">08:30–19:00 · 9h</td><td class="num">1h36 / 1h30</td><td class="num c">1</td><td class="num c">2</td><td class="num c">3</td></tr>
             <tr><td class="t">Sábado</td><td class="fg">—</td><td class="num sab">07:45–14:00 · 6h</td><td class="num">15 min</td><td class="num c">1</td><td class="num c">1</td><td class="num c">3</td></tr>
           </tbody>
         </table></div>
@@ -226,7 +226,7 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
           </tbody>
         </table></div>
         <ul>
-          <li>Pessoas presentes no dia útil: 5 (07:20–09:36) · 11 (09:36–16:44, picos) · 6 (16:44–19h). Primeira turma entra 07:20; Loja abre 07:30.</li>
+          <li>Pessoas presentes no dia útil: 5 (07:30–09:00) · 11 (09:00–17:30, picos) · 6 (17:30–19h).</li>
           <li>Quarta: 1 vendedor treinado cobre o caixa. Gerente fora do revezamento (seg–sex).</li>
         </ul>
       </div>
@@ -235,15 +235,16 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
         <h2>Televendas <span class="chip ok">fechada</span></h2>
         <div class="kv">
           <div><small>Seg–sex</small><b>08:00–19:00</b></div>
-          <div><small>Sábado</small><b>08:00–14:00</b></div>
+          <div><small>Sábado</small><b>08:00–14:30</b></div>
           <div><small>Quadro</small><b>15 vend · 3 orç · 2 gestão</b></div>
         </div>
         <div class="tw"><table>
           <thead><tr><th>Turno</th><th>Semana sem sábado</th><th>Semana com sábado</th><th>Intervalo</th></tr></thead>
           <tbody>
-            <tr><td class="t">Manhã</td><td class="num">08:00–17:24 · 8h24</td><td class="num">08:00–18:00 · 9h</td><td class="num">12–13h</td></tr>
-            <tr><td class="t">Tarde</td><td class="num">09:36–19:00 · 8h24</td><td class="num">09:00–19:00 · 9h</td><td class="num">13–14h</td></tr>
-            <tr><td class="t">Sábado</td><td class="fg">—</td><td class="num sab">08:00–14:15 · 6h</td><td class="num">15 min</td></tr>
+            <tr><td class="t">Canal aberto, escala 1</td><td class="fg">—</td><td class="num">08:00–18:30 · 9h</td><td class="num">1h30</td></tr>
+            <tr><td class="t">Canal aberto, escala 2</td><td class="fg">—</td><td class="num">08:30–19:00 · 9h</td><td class="num">1h30</td></tr>
+            <tr><td class="t">Tarde (gerente, orç., exclusivo)</td><td class="num">09:00–19:00 · 8h24</td><td class="fg">—</td><td class="num">1h36</td></tr>
+            <tr><td class="t">Sábado</td><td class="fg">—</td><td class="num sab">08:00–14:30 · 6h</td><td class="num">30 min</td></tr>
           </tbody>
         </table></div>
         <div class="tw"><table>
@@ -267,8 +268,8 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
         <div class="tw"><table>
           <thead><tr><th>Grupo</th><th>Composição</th><th>Seg</th><th>Ter–Sex</th><th>Sáb</th><th>Total</th></tr></thead>
           <tbody>
-            <tr><td class="t">A · folga sábado</td><td>coordenação, 2 motoboys, 1 Sedex</td><td class="num">08:00–17:24</td><td class="num">08:00–17:24</td><td class="fg">folga</td><td class="num">42h</td></tr>
-            <tr><td class="t">B · folga segunda</td><td>auxiliar, 1 motoboy, 1 Sedex</td><td class="fg">folga</td><td class="num">08:00–17:15 · 8h15</td><td class="num sab">08:00–18:00 · 9h</td><td class="num">42h</td></tr>
+            <tr><td class="t">A · folga sábado</td><td>coordenação, 2 motoboys, 1 Sedex</td><td class="num">08:00–18:00</td><td class="num">08:00–18:00</td><td class="fg">folga</td><td class="num">42h</td></tr>
+            <tr><td class="t">B · folga segunda</td><td>auxiliar, 1 motoboy, 1 Sedex</td><td class="fg">folga</td><td class="num">08:00–17:30 · 8h15</td><td class="num sab">08:00–18:30 · 9h</td><td class="num">42h</td></tr>
           </tbody>
         </table></div>
         <ul>
@@ -280,7 +281,7 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
       <div class="card rs" id="rs-adm">
         <h2>Administrativo <span class="chip warn">sem alteração</span></h2>
         <ul>
-          <li>Seg–sex 08:00–17:24, intervalo 12–13h, folga sábado e domingo (42h).</li>
+          <li>Seg–sex 08:00–18:00, almoço 1h36 (12:00–13:36), folga sábado e domingo (42h).</li>
         </ul>
       </div>
     </div>
