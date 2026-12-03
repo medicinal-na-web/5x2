@@ -19,7 +19,7 @@ Sábado começa às 09:00: saída sexta 22:00 exige 11h de interjornada.
 |---|---|---|---|---|---|
 | **Diurno (33)** | 06:30–16:30 (9h) | 06:30–15:45 (8h15) | folga | sáb + dom | 9h + 4 × 8h15 = 42h |
 | **Noturno (26)** | folga | 12:30–22:00 (8h30) | 09:00–18:00 (8h) | seg + dom | 4 × 8h30 + 8h = 42h |
-| **Comercial (13)** | 08:00–17:24 | 08:00–17:24 | folga | sáb + dom | 5 × 8h24 = 42h |
+| **Comercial (13)** | 08:00–18:00 (almoço 1h36) | 08:00–18:00 (almoço 1h36) | folga | sáb + dom | 5 × 8h24 = 42h |
 
 - Intervalo de 1h: diurno 11–12h; noturno 18–19h; seg e sáb no meio do dia.
 - Mantém o funcionamento atual (06:30–22:00); ninguém passa das 22h, sem adicional noturno.
