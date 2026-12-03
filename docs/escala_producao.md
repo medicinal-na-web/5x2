@@ -7,9 +7,9 @@
 | Turno | Hoje | Proposto |
 |---|---|---|
 | Diurno | 06:30–15:30 | 06:30–15:45 |
-| Noturno | 12:45–22:00 | 12:45–22:00 (igual) |
+| Noturno | 12:45–22:00 | 12:30–22:00 |
 | Funcionamento | 06:30–22:00 | 06:30–22:00 (igual) |
-| Sobreposição | 12:45–15:30 (2h45) | 12:45–15:45 (3h) |
+| Sobreposição | 12:45–15:30 (2h45) | 12:30–15:45 (3h15) |
 
 Sábado começa às 09:00: saída sexta 22:00 exige 11h de interjornada.
 
@@ -18,7 +18,7 @@ Sábado começa às 09:00: saída sexta 22:00 exige 11h de interjornada.
 | Turno | Seg | Ter–Sex | Sáb | Folgas | Total |
 |---|---|---|---|---|---|
 | **Diurno (33)** | 06:30–16:30 (9h) | 06:30–15:45 (8h15) | folga | sáb + dom | 9h + 4 × 8h15 = 42h |
-| **Noturno (26)** | folga | 12:45–22:00 (8h15) | 09:00–19:00 (9h) | seg + dom | 4 × 8h15 + 9h = 42h |
+| **Noturno (26)** | folga | 12:30–22:00 (8h30) | 09:00–18:00 (8h) | seg + dom | 4 × 8h30 + 8h = 42h |
 | **Comercial (13)** | 08:00–17:24 | 08:00–17:24 | folga | sáb + dom | 5 × 8h24 = 42h |
 
 - Intervalo de 1h: diurno 11–12h; noturno 18–19h; seg e sáb no meio do dia.
@@ -26,14 +26,14 @@ Sábado começa às 09:00: saída sexta 22:00 exige 11h de interjornada.
 - **Diferenciados, externo e almoxarifado**: seg–sex, horário comercial, folga obrigatória no sábado.
 
 ## Homogeneização no sábado
-Os 3 do diurno revezam: 1 por sábado (cada um a cada 3 semanas). Na semana do sábado: folga segunda, ter–sex 06:30–15:45, sáb 09:00–19:00 (42h).
+Os 3 do diurno revezam: 1 por sábado (cada um a cada 3 semanas). Na semana do sábado: folga segunda, ter–sex 06:30–16:00 (8h30), sáb 09:00–18:00 (8h) = 42h.
 
 ## Farmacêutica responsável
 
 | | Seg | Ter–Sex | Sáb |
 |---|---|---|---|
 | Gabriela (segue o diurno) | 06:30–16:30 | 06:30–15:45, intervalo 13–14h | folga |
-| Monike (noturno) | folga | 12:45–22:00, intervalo 14:30–15:30 | 09:00–19:00 |
+| Monike (noturno) | folga | 12:30–22:00, intervalo 14:30–15:30 | 09:00–18:00 |
 
 Ter–sex: cobertura contínua 06:30–22:00 (intervalos dentro da sobreposição).
 Seg e sáb: farmacêutica única — manipulação pausa no intervalo dela ou há substituto designado.
@@ -42,7 +42,7 @@ Seg e sáb: farmacêutica única — manipulação pausa no intervalo dela ou h�
 
 | | Seg | Ter–Sex | Sáb |
 |---|---|---|---|
-| Funcionamento | 06:30–16:30 | 06:30–22h | 09–19h |
+| Funcionamento | 06:30–16:30 | 06:30–22h | 09–18h |
 | Equipe | diurno + comercial (46) | todos | noturno + 1 homogeneização (27) |
 
 ## Pendências

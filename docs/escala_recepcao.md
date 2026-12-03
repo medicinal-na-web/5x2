@@ -1,6 +1,6 @@
 # Escala da Recepção (Loja) — proposta fechada
 
-Fechamento às 20h nos dias úteis e às 14h no sábado. Escala por função, 42h semanais, 5x2.
+Fechamento às 20h nos dias úteis e às 14h no sábado (abre 07:45). Escala por função, 42h semanais, 5x2.
 
 ## Quadro
 11 pessoas: 2 caixas, 3 balcão, 6 vendedores. Gerente fora do revezamento (seg–sex).
@@ -13,7 +13,7 @@ Caixas: Alana Catarina de Souza Pereira (transferida do Administrativo) e Ana Pa
 |---|---|---|---|
 | Manhã | 08:00–17:24 (8h24) | 08:00–18:00 (9h) | 12:00–13:00 |
 | Tarde | 10:36–20:00 (8h24) | 10:00–20:00 (9h) | 14:00–15:00 |
-| Sábado | — | 08:00–14:15 (6h) | 15 min, escalonado |
+| Sábado | — | 07:45–14:00 (6h) | 15 min, escalonado |
 | **Total** | **5 × 8h24 = 42h** | **4 × 9h + 6h = 42h** | |
 
 Limite diário: 9h. Domingo: folga para todos. Jornada desigual entre semanas exige acordo de compensação.
@@ -25,7 +25,7 @@ Limite diário: 9h. Domingo: folga para todos. Jornada desigual entre semanas ex
 | Manhã | 1 | 1 | 3 | 5 |
 | Tarde | 1 | 2 | 3 | 6 |
 
-## Sábado (08:00–14:15)
+## Sábado (07:45–14:00)
 
 | Caixa | Balcão | Vendedores | Total |
 |---|---|---|---|
