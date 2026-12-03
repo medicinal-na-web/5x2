@@ -122,6 +122,20 @@ tfoot td{background:var(--soft); font-weight:700; border-top:1px solid var(--lin
 .vazio{padding:36px 16px; text-align:center; color:var(--mut)}
 dialog{border:1px solid var(--line); border-radius:var(--radius); background:var(--card); color:var(--ink); padding:16px; width:min(560px,calc(100vw - 32px)); box-shadow:var(--shadow)}
 dialog::backdrop{background:rgba(10,16,22,.45)}
+/* Resumo das escalas */
+.rs-nav{display:flex; flex-wrap:wrap; gap:6px}
+.rs-nav a{border:1px solid var(--line); border-radius:999px; padding:3px 11px; font-size:12.5px; font-weight:600; color:var(--ink); text-decoration:none; background:var(--card)}
+.rs-nav a:hover{border-color:var(--brand2)}
+.rs{scroll-margin-top:110px}
+.rs h2{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.rs ul{padding-left:18px; display:flex; flex-direction:column; gap:3px; font-size:13.5px}
+.rs td.t{font-weight:600}
+.rs td.sab{color:var(--sat); font-weight:600}
+.rs td.fg{color:var(--mut)}
+.rs .kv{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:8px}
+.rs .kv div{background:var(--soft); border-radius:8px; padding:8px 10px; display:flex; flex-direction:column; gap:2px}
+.rs .kv small{font-size:11px; font-weight:700; color:var(--mut); text-transform:uppercase; letter-spacing:.04em}
+.rs .kv b{font:600 15px/1.2 var(--mono)}
 @media (prefers-reduced-motion: reduce){*{transition:none!important; animation:none!important}}
 </style>
 
@@ -132,6 +146,7 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
   </div>
   <nav class="tabs" role="tablist" aria-label="Seções">
     <button role="tab" data-tab="geral" aria-selected="true">Visão geral</button>
+    <button role="tab" data-tab="resumo" aria-selected="false">Resumo das escalas</button>
     <button role="tab" data-tab="escala" aria-selected="false">Escala</button>
     <button role="tab" data-tab="setores" aria-selected="false">Setores e horários</button>
     <button role="tab" data-tab="pessoas" aria-selected="false">Colaboradores</button>
@@ -151,6 +166,115 @@ dialog::backdrop{background:rgba(10,16,22,.45)}
       <div class="card">
         <div class="row"><h2>O que precisa de atenção</h2><span class="mut small">Conferência do modelo de 4 semanas</span></div>
         <div class="tw"><table><thead><tr><th>Setor</th><th>Problema</th><th>Onde</th></tr></thead><tbody id="alertas"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUMO DAS ESCALAS -->
+  <section data-pane="resumo" hidden>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <p class="aviso"><b>Proposta:</b> escalas por setor, sem nomes. Todas fecham 42h por semana, no máximo 9h por dia, 11h de descanso entre jornadas e domingo livre. Jornada diferente entre semanas exige acordo de compensação.</p>
+      <nav class="rs-nav" aria-label="Setores">
+        <a href="#rs-prod">Produção</a><a href="#rs-rec">Recepção</a><a href="#rs-tel">Televendas</a><a href="#rs-log">Logística</a><a href="#rs-adm">Administrativo</a>
+      </nav>
+
+      <div class="card rs" id="rs-prod">
+        <h2>Produção <span class="chip ok">fechada</span></h2>
+        <div class="kv">
+          <div><small>Ter–sex</small><b>07:30–21:00</b></div>
+          <div><small>Segunda</small><b>08:00–18:00</b></div>
+          <div><small>Sábado</small><b>08:00–18:00</b></div>
+          <div><small>Turnos juntos</small><b>11:45–16:45</b></div>
+        </div>
+        <div class="tw"><table>
+          <thead><tr><th>Turno</th><th>Seg</th><th>Ter–Sex</th><th>Sáb</th><th>Intervalo</th><th>Total</th></tr></thead>
+          <tbody>
+            <tr><td class="t">Diurno</td><td class="num">08:00–18:00 · 9h</td><td class="num">07:30–16:45 · 8h15</td><td class="fg">folga</td><td class="num">12–13h</td><td class="num">42h</td></tr>
+            <tr><td class="t">Noturno</td><td class="fg">folga</td><td class="num">11:45–21:00 · 8h15</td><td class="num sab">08:00–18:00 · 9h</td><td class="num">17–18h</td><td class="num">42h</td></tr>
+            <tr><td class="t">Comercial</td><td class="num">08:00–17:24</td><td class="num">08:00–17:24</td><td class="fg">folga</td><td class="num">12–13h</td><td class="num">42h</td></tr>
+          </tbody>
+        </table></div>
+        <ul>
+          <li><b>Comercial</b>: diferenciados, externo e almoxarifado — folga obrigatória no sábado.</li>
+          <li><b>Homogeneização</b>: 1 do diurno por sábado, em rodízio (cada um a cada 3 semanas); nessa semana folga na segunda.</li>
+          <li><b>Farmacêutica</b>: uma acompanha o diurno e outra o noturno (intervalo 15–16h) — cobertura contínua ter–sex. Seg e sáb com uma só.</li>
+          <li>Sábado da sexta: saída 21:00 → entrada 08:00 respeita as 11h de descanso.</li>
+        </ul>
+      </div>
+
+      <div class="card rs" id="rs-rec">
+        <h2>Recepção (Loja) <span class="chip ok">fechada</span></h2>
+        <div class="kv">
+          <div><small>Seg–sex</small><b>08:00–20:00</b></div>
+          <div><small>Sábado</small><b>08:00–14:00</b></div>
+          <div><small>Quadro</small><b>2 cx · 3 balcão · 6 vend</b></div>
+        </div>
+        <div class="tw"><table>
+          <thead><tr><th>Turno</th><th>Semana sem sábado</th><th>Semana com sábado</th><th>Intervalo</th><th>Caixa</th><th>Balcão</th><th>Vendedores</th></tr></thead>
+          <tbody>
+            <tr><td class="t">Manhã</td><td class="num">08:00–17:24 · 8h24</td><td class="num">08:00–18:00 · 9h</td><td class="num">12–13h</td><td class="num c">1</td><td class="num c">1</td><td class="num c">3</td></tr>
+            <tr><td class="t">Tarde</td><td class="num">10:36–20:00 · 8h24</td><td class="num">10:00–20:00 · 9h</td><td class="num">14–15h</td><td class="num c">1</td><td class="num c">2</td><td class="num c">3</td></tr>
+            <tr><td class="t">Sábado</td><td class="fg">—</td><td class="num sab">08:00–14:15 · 6h</td><td class="num">15 min</td><td class="num c">1</td><td class="num c">1</td><td class="num c">3</td></tr>
+          </tbody>
+        </table></div>
+        <div class="tw"><table>
+          <thead><tr><th>Função</th><th>Sábado</th><th>Folga no dia útil</th></tr></thead>
+          <tbody>
+            <tr><td class="t">Caixa</td><td>sábado sim, sábado não</td><td>quarta</td></tr>
+            <tr><td class="t">Balcão</td><td>1 a cada 3 semanas</td><td>terça</td></tr>
+            <tr><td class="t">Vendedores</td><td>grupos de 3, alternando</td><td>seg, qui, sex (1 por dia)</td></tr>
+          </tbody>
+        </table></div>
+        <ul>
+          <li>Pessoas presentes no dia útil: 5 (08–10:36) · 11 (picos) · 6 (17:24–20h).</li>
+          <li>Quarta: 1 vendedor treinado cobre o caixa. Gerente fora do revezamento (seg–sex).</li>
+        </ul>
+      </div>
+
+      <div class="card rs" id="rs-tel">
+        <h2>Televendas <span class="chip ok">fechada</span></h2>
+        <div class="kv">
+          <div><small>Seg–sex</small><b>08:00–19:00</b></div>
+          <div><small>Sábado</small><b>08:00–14:00</b></div>
+          <div><small>Quadro</small><b>15 vend · 3 orç · 2 gestão</b></div>
+        </div>
+        <div class="tw"><table>
+          <thead><tr><th>Turno</th><th>Semana sem sábado</th><th>Semana com sábado</th><th>Intervalo</th></tr></thead>
+          <tbody>
+            <tr><td class="t">Manhã</td><td class="num">08:00–17:24 · 8h24</td><td class="num">08:00–18:00 · 9h</td><td class="num">12–13h</td></tr>
+            <tr><td class="t">Tarde</td><td class="num">09:36–19:00 · 8h24</td><td class="num">09:00–19:00 · 9h</td><td class="num">13–14h</td></tr>
+            <tr><td class="t">Sábado</td><td class="fg">—</td><td class="num sab">08:00–14:15 · 6h</td><td class="num">15 min</td></tr>
+          </tbody>
+        </table></div>
+        <div class="tw"><table>
+          <thead><tr><th>Função</th><th>Manhã</th><th>Tarde</th><th>Sábado</th></tr></thead>
+          <tbody>
+            <tr><td class="t">Vendedores canal geral (10)</td><td class="num c">8</td><td class="num c">2</td><td>5, alternando</td></tr>
+            <tr><td class="t">Vendedores canal exclusivo (5)</td><td class="num c">—</td><td class="num c">5</td><td class="fg">nunca</td></tr>
+            <tr><td class="t">Orçamentistas (3)</td><td class="num c">2</td><td class="num c">1</td><td>1, a cada 3 semanas</td></tr>
+            <tr><td class="t">Analista</td><td class="num c">1</td><td class="num c">—</td><td class="fg">—</td></tr>
+            <tr><td class="t">Gerente (fecha o setor)</td><td class="num c">—</td><td class="num c">1</td><td class="fg">—</td></tr>
+          </tbody>
+        </table></div>
+        <ul>
+          <li>Folgas somente <b>quinta e sexta</b> (3 por dia); seg–qua equipe completa.</li>
+          <li>Em decisão: sábado com 5 ou 6 vendedores (demanda ~220 pedidos).</li>
+        </ul>
+      </div>
+
+      <div class="card rs" id="rs-log">
+        <h2>Logística <span class="chip warn">em definição</span></h2>
+        <ul>
+          <li>Planilha atual: seg–sex 8h24; 3 trabalham no sábado, alternando semanas, com 1 folga no dia útil.</li>
+          <li>Horário de funcionamento e duração do sábado a confirmar.</li>
+        </ul>
+      </div>
+
+      <div class="card rs" id="rs-adm">
+        <h2>Administrativo <span class="chip warn">sem alteração</span></h2>
+        <ul>
+          <li>Seg–sex 08:00–17:24, intervalo 12–13h, folga sábado e domingo (42h).</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -354,6 +478,7 @@ function mostraAba(t){
   renderAba();
 }
 document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => mostraAba(b.dataset.tab));
+document.querySelectorAll('.rs-nav a').forEach(a => a.onclick = e => { e.preventDefault(); const el = document.querySelector(a.getAttribute('href')); if(el) window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - document.querySelector('header').offsetHeight - 10, behavior:'smooth'}); });
 const pronto = () => carregou.geral && carregou.setores && carregou.pessoas;
 
 function renderAba(){
@@ -366,7 +491,7 @@ function renderAba(){
   }
   $('carga').hidden = true;
   document.querySelectorAll('[data-pane]').forEach(s => s.hidden = s.dataset.pane !== aba);
-  ({geral:renderGeral, escala:renderEscala, setores:renderSetores, pessoas:renderPessoas, regras:renderRegras})[aba]();
+  ({geral:renderGeral, resumo:()=>{}, escala:renderEscala, setores:renderSetores, pessoas:renderPessoas, regras:renderRegras})[aba]();
 }
 function renderTudo(){ preencheSelects(); renderAba(); }
 
