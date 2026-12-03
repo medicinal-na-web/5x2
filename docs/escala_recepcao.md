@@ -5,6 +5,8 @@ Fechamento às 20h nos dias úteis e às 14h no sábado. Escala por função, 42
 ## Quadro
 11 pessoas: 2 caixas, 3 balcão, 6 vendedores. Gerente fora do revezamento (seg–sex).
 
+Caixas: Alana Catarina de Souza Pereira (transferida do Administrativo) e Ana Paula Monteiro (nova).
+
 ## Turnos
 
 | Turno | Semana sem sábado | Semana com sábado | Intervalo |
