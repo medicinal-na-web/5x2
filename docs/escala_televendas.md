@@ -3,7 +3,9 @@
 Fechamento às 19h nos dias úteis (inclusive sexta) e às 14h no sábado. Escala por função, 42h semanais, 5x2.
 
 ## Quadro
-20 pessoas: gerente, analista, 3 orçamentistas, 15 vendedores.
+20 pessoas: gerente, analista, 3 orçamentistas, 15 vendedores, sendo:
+- **10 vendedores do canal geral**: revezam o sábado.
+- **5 vendedores do canal exclusivo** (Nicole, Junior, Maria Carolina, Matheus, Luana): folgam **obrigatoriamente** no sábado; trabalham seg–sex, 08h24/dia, sem folga em dia útil.
 
 ## Demanda (jun–nov/2026)
 
@@ -28,7 +30,7 @@ Limite diário: 9h. Domingo: folga para todos. Jornada desigual entre semanas ex
 
 | Função | Manhã | Tarde | Sábado |
 |---|---|---|---|
-| Vendedores (15) | 8 | 7 | 7 ou 8 (metade, alternando semanalmente) |
+| Vendedores (15) | 8 | 7 | 5 do canal geral (metade, alternando semanalmente) |
 | Orçamentistas (3) | 2 | 1 | 1 (cada um a cada 3 semanas) |
 | Analista | 1 | — | — |
 | Gerente | — | 1 (fecha o setor) | — |
@@ -38,10 +40,12 @@ Quem trabalha no sábado folga um dia útil, **somente na quinta ou na sexta** (
 
 | | Seg–qua | Qui | Sex |
 |---|---|---|---|
-| Folgas | 0 | 4 | 4–5 |
-| Vendedores presentes | 15 | ~11 | ~11 |
+| Folgas | 0 | 3 | 3 |
+| Vendedores presentes | 15 | 12–13 | 12–13 |
 
-Atenção: qui/sex têm ~500 pedidos/dia; com ~11 vendedores a capacidade fica perto do limite (hoje ~13 ativos por dia).
+Folgas da semana: 5 vendedores do canal geral + 1 orçamentista.
+
+Atenção: o sábado tem ~220 pedidos; 5 vendedores atendem cerca de 150–175. Alternativa: 6 por sábado (cada vendedor do canal geral trabalha 3 de cada 5 sábados), com 7 folgas qui/sex.
 
 ## Vendedores por faixa (dia útil, sem folgas)
 
