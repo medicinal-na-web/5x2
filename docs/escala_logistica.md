@@ -1,4 +1,4 @@
-# Escala da Logística — proposta
+# Escala da Logística — proposta fechada
 
 6 pessoas: coordenação, 2 motoboys, 2 Sedex, 1 auxiliar. 42h semanais, 5x2.
 
@@ -18,6 +18,7 @@ Intervalo de 1h (12–13h). Sábado acompanha o horário da produção (08–18h
 | Pessoas | 3 | 6 | 3 |
 | Motoboy / Sedex | 1 / 1 | 2 / 2 | 1 / 1 |
 
+Horário comercial. **Grupos fixos.**
+
 ## A confirmar
-- Horário real de entrada/saída e de coletas dos Correios.
-- Grupos fixos ou troca periódica (ex.: mensal).
+- Horário de coleta dos Correios (Sedex do grupo B no sábado).
