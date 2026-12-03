@@ -4,7 +4,7 @@ Fechamento às 19h nos dias úteis (inclusive sexta) e às 14h no sábado. Escal
 
 ## Quadro
 20 pessoas: gerente, analista, 3 orçamentistas, 15 vendedores, sendo:
-- **10 vendedores do canal geral**: revezam o sábado.
+- **10 vendedores do canal aberto**: trabalham **todos os sábados**; folga em um dia entre quarta e sexta; jornada fixa de semana com sábado (4 × 9h + 6h).
 - **5 vendedores do canal exclusivo** (Nicole Betiati, Arilton Junior, Maria Carolina, Matheus Franco, Luana): folgam **obrigatoriamente** no sábado; trabalham seg–sex no turno da tarde (09:36–19:00), sem folga em dia útil.
 
 ## Demanda (jun–nov/2026)
@@ -30,26 +30,26 @@ Limite diário: 9h. Domingo: folga para todos. Jornada desigual entre semanas ex
 
 | Função | Manhã | Tarde | Sábado |
 |---|---|---|---|
-| Vendedores canal geral (10) | 8 | 2 | 5 (metade, alternando semanalmente) |
+| Vendedores canal aberto (10) | 8 | 2 | 10 (todos, toda semana) |
 | Vendedores canal exclusivo (5) | — | 5 | — |
 | Orçamentistas (3) | 2 | 1 | 1 (cada um a cada 3 semanas) |
 | Analista | 1 | — | — |
 | Gerente | — | 1 (fecha o setor) | — |
 
 ## Folgas
-Quem trabalha no sábado folga um dia útil, **somente na quinta ou na sexta** (seg–qua sem folgas, equipe completa).
+Quem trabalha no sábado folga um dia útil, **somente quarta, quinta ou sexta** (seg–ter sem folgas).
 
-| | Seg–qua | Qui | Sex |
-|---|---|---|---|
-| Folgas | 0 | 3 | 3 |
-| Vendedores presentes | 15 | 12–13 | 12–13 |
+| | Seg–ter | Qua | Qui | Sex |
+|---|---|---|---|---|
+| Folgas (10 vendedores + 1 orçamentista) | 0 | 4 | 4 | 3 |
+| Vendedores presentes | 15 | 11–12 | 11–12 | 12 |
 
-Folgas da semana: 5 vendedores do canal geral + 1 orçamentista.
-
-Atenção: o sábado tem ~220 pedidos; 5 vendedores atendem cerca de 150–175. Alternativa: 6 por sábado (cada vendedor do canal geral trabalha 3 de cada 5 sábados), com 7 folgas qui/sex.
+Sábado: 10 vendedores para ~220 pedidos (~22 por vendedor).
 
 ## Vendedores por faixa (dia útil, sem folgas)
 
 | 08:00–09:36 | 09:36–12:00 | 12:00–13:00 | 13:00–14:00 | 14:00–17:24 | 17:24–19:00 |
 |---|---|---|---|---|---|
 | 8 | 15 | 7 | 8 | 15 | 7 |
+
+(seg–ter; qua–sex com 3–4 vendedores a menos)
