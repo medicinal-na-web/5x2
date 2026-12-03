@@ -5,7 +5,7 @@ Fechamento às 19h nos dias úteis (inclusive sexta) e às 14h no sábado. Escal
 ## Quadro
 20 pessoas: gerente, analista, 3 orçamentistas, 15 vendedores, sendo:
 - **10 vendedores do canal geral**: revezam o sábado.
-- **5 vendedores do canal exclusivo** (Nicole, Junior, Maria Carolina, Matheus, Luana): folgam **obrigatoriamente** no sábado; trabalham seg–sex, 08h24/dia, sem folga em dia útil.
+- **5 vendedores do canal exclusivo** (Nicole, Junior, Maria Carolina, Matheus, Luana): folgam **obrigatoriamente** no sábado; trabalham seg–sex no turno da tarde (09:36–19:00), sem folga em dia útil.
 
 ## Demanda (jun–nov/2026)
 
@@ -30,7 +30,8 @@ Limite diário: 9h. Domingo: folga para todos. Jornada desigual entre semanas ex
 
 | Função | Manhã | Tarde | Sábado |
 |---|---|---|---|
-| Vendedores (15) | 8 | 7 | 5 do canal geral (metade, alternando semanalmente) |
+| Vendedores canal geral (10) | 8 | 2 | 5 (metade, alternando semanalmente) |
+| Vendedores canal exclusivo (5) | — | 5 | — |
 | Orçamentistas (3) | 2 | 1 | 1 (cada um a cada 3 semanas) |
 | Analista | 1 | — | — |
 | Gerente | — | 1 (fecha o setor) | — |
