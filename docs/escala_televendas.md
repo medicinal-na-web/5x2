@@ -34,7 +34,14 @@ Limite diário: 9h. Domingo: folga para todos. Jornada desigual entre semanas ex
 | Gerente | — | 1 (fecha o setor) | — |
 
 ## Folgas
-Quem trabalha no sábado folga um dia útil: 8 a 9 folgas por semana, 1 ou 2 por dia. Terça e quarta (maior volume) com no máximo 1 folga.
+Quem trabalha no sábado folga um dia útil, **somente na quinta ou na sexta** (seg–qua sem folgas, equipe completa).
+
+| | Seg–qua | Qui | Sex |
+|---|---|---|---|
+| Folgas | 0 | 4 | 4–5 |
+| Vendedores presentes | 15 | ~11 | ~11 |
+
+Atenção: qui/sex têm ~500 pedidos/dia; com ~11 vendedores a capacidade fica perto do limite (hoje ~13 ativos por dia).
 
 ## Vendedores por faixa (dia útil, sem folgas)
 
