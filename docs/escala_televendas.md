@@ -5,7 +5,7 @@ Fechamento às 19h nos dias úteis (inclusive sexta) e às 14h no sábado. Escal
 ## Quadro
 20 pessoas: gerente, analista, 3 orçamentistas, 15 vendedores, sendo:
 - **10 vendedores do canal geral**: revezam o sábado.
-- **5 vendedores do canal exclusivo** (Nicole, Junior, Maria Carolina, Matheus, Luana): folgam **obrigatoriamente** no sábado; trabalham seg–sex no turno da tarde (09:36–19:00), sem folga em dia útil.
+- **5 vendedores do canal exclusivo** (Nicole Betiati, Arilton Junior, Maria Carolina, Matheus Franco, Luana): folgam **obrigatoriamente** no sábado; trabalham seg–sex no turno da tarde (09:36–19:00), sem folga em dia útil.
 
 ## Demanda (jun–nov/2026)
 
